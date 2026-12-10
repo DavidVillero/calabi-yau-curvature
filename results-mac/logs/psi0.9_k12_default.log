@@ -1,0 +1,22 @@
+psi=0.9: eps_s=0.00815  core amplitude estimate a = 2.755 * k
+psi=0.9 k=12 n_w=3 eps_s=0.00815 a=[  23.1739 -131.7527  964.0099]  sigma=4.3e-04  core |dlog eta| rms 1.2e-03 max 3.7e-03  S3 rho [93.221, 93.649]  peak 93.656  predicted 92.810  |Ric|/|Rm| on S3 1.2e-02  (231s)
+real 240.26
+user 248.09
+sys 3.19
+          2407776256  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              846804  page reclaims
+                 137  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 725  voluntary context switches
+              103917  involuntary context switches
+       2145200610385  instructions retired
+        784068159458  cycles elapsed
+          2816265288  peak memory footprint

@@ -28,23 +28,31 @@ The constants come from the local models alone; nothing is fitted.
 | 0.7 | 11.346   | 11.291    | +0.49% |
 | 0.8 | 18.148   | 18.069    | +0.44% |
 
-**Quintic family** Σ Zᵢ⁵ − 5ψ ∏ Zᵢ = 0 (125 conifold points at ψ = 1), conifold-enriched fits, degree 12:
+**Quintic family** Σ Zᵢ⁵ − 5ψ ∏ Zᵢ = 0 (125 conifold points at ψ = 1), conifold-enriched fits, default
+settings, by degree (degree 14 and 16 run natively on an Apple M1 Mac mini; see `results-mac/`):
 
-| ψ    | measured | predicted | gap  |
-|------|----------|-----------|------|
-| 0.8  | 35.363   | 35.048    | +0.90% |
-| 0.9  | 93.654   | 92.668    | +1.06% |
-| 0.95 | 240.727  | 238.915   | +0.76% |
+| ψ    | predicted | degree 12 | degree 14 | degree 16 | gap at 16 |
+|------|-----------|-----------|-----------|-----------|-----------|
+| 0.8  | 35.048    | 35.363    | 35.318    | 35.262    | +0.61% |
+| 0.9  | 92.668    | 93.654    | 93.369    | 92.984    | +0.34% |
+| 0.95 | 238.915   | 240.727   | 240.192   | 239.912   | +0.42% |
+
+With default settings the gap shrinks with degree at every ψ. At ψ = 0.9, degree 16, changing one setting
+moves the peak much more than that: the enrichment width (`eps_factor` 0.7 → 1.4) gives 92.08 to 94.00
+(−0.64% to +1.44%), which brackets the prediction; the near-node weight (`WNEAR` 0.15 → 0.6) gives 92.92
+to 93.09. All degree-16 fits stopped at the optimizer's 120-iteration cap, so those peaks may still move.
+
+![Quintic gap by degree](assets/quintic-gap-by-degree.png)
 
 Predictions use exact periods: the vanishing-sphere period from the ₄F₃ fundamental period and
 m_Ω from the analytic Hodge pairing (`src/verify_periods.py`). "Measured" is the largest curvature found
-on one particular fitted metric (K3: degree 10, degree 12 at ψ = 0.8; quintic: conifold-enriched, degree 12).
+on one particular fitted metric (K3: degree 10, degree 12 at ψ = 0.8; quintic: conifold-enriched, degree 16).
 
 These are comparisons with fitted metrics, not error bars on the exact Ricci-flat peak. The fitted values
 are **not** upper bounds: at ψ = 0.7 the enriched peak rose with degree (19.71 → 19.83), and a fit at
 ψ = 0.95 using a different radial profile in place of the conifold one gave 238.10, *below* the
-prediction. Variation between fitting methods is comparable to the gaps, so neither their size nor their
-sign should be read as geometry.
+prediction. At degree 16 the spread between fitting setups (about 2% at ψ = 0.9) is several times the
+remaining gap, so neither its size nor its sign should be read as geometry.
 
 Also included: candidate critical points of |Rm|² on the Fermat quartic (largest value found on an orbit
 of 192 points with all |Zᵢ| equal, smallest at the 24 most symmetric points, a ratio of about 15 in |Rm|²
@@ -82,8 +90,9 @@ Key files:
 
 ## Running
 
-Requires Python 3.10+ (`pip install -r requirements.txt`). Everything runs on a CPU; a 2-core machine
-was used throughout.
+Requires Python 3.10+ (`pip install -r requirements.txt`). Everything runs on a CPU. The original results used a 2-core,
+7 GB machine; the degree-14 and 16 quintic fits in `results-mac/` ran natively on an Apple M1 Mac mini
+(8 cores, 16 GB), using multicore C kernels for the feature and Jacobian steps (degree 16 needs ~7 GB).
 
 ```
 cd src
@@ -108,11 +117,13 @@ ratio ρ_max/ρ_pred → 1 a candidate corollary. What appears to be new here is
 benchmark along these two families, not the underlying idea.
 
 Open question: after the period dependence is removed, does a finite-distance correction survive a change of
-numerical method (radial profile, width, search start)? Corrections and pointers are welcome via issues.
+numerical method (radial profile, width, search start)? So far it does not: at degree 16 the quintic gap is
+smaller than the spread between fitting setups. Corrections and pointers are welcome via issues.
 
 The code, derivations and literature search were done with Claude (Anthropic). An independent AI-assisted
 review (Dec 2026) checked the constants, periods and curvature code, and found the errors listed in
-`NOTES.md` under Errata.
+`NOTES.md` under Errata. The same reviewer ran the higher-degree quintic fits in `results-mac/`
+(its report is `results-mac/REPORT.md`).
 
 ## License
 

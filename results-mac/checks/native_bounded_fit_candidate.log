@@ -1,0 +1,30 @@
+Testing explicit-FMA candidate library from results-mac/checks
+complex coefficient conversion: bitwise identical products for five shapes
+[     2.0 s] Training features: 645 points, 17 coefficients
+[     2.0 s] Training features ready; computing enrichment derivatives
+degree 6 training features compared at 645 points; 17 coefficients
+[     3.8 s] Computing weighted feature SVD
+[     3.8 s] SVD kept 14 of 17 directions; starting optimizer
+[     3.8 s] Accepted iteration 1, training loss 2.359146083e-03
+[     3.9 s] Accepted iteration 10, training loss 2.355725621e-05
+[     4.0 s] Fit complete after 14 accepted iterations, training loss 2.355725621e-05; validating and refining peak
+[     4.0 s] Computing weighted feature SVD
+[     4.0 s] SVD kept 14 of 17 directions; starting optimizer
+[     4.0 s] Accepted iteration 1, training loss 2.359146083e-03
+[     4.0 s] Accepted iteration 10, training loss 2.355725621e-05
+[     4.1 s] Fit complete after 14 accepted iterations, training loss 2.355725621e-05; validating and refining peak
+blocked NumPy Jacobian vs original c bitwise equal True
+blocked NumPy Jacobian vs original a bitwise equal True
+blocked NumPy Jacobian vs original training loss bitwise equal True
+original solver c relative norm error 0.0 max abs diff 0.0
+original solver a relative norm error 0.0 max abs diff 0.0
+original solver training loss relative norm error 0.0 max abs diff 0.0
+blocked NumPy Jacobian c relative norm error 0.0 max abs diff 0.0
+blocked NumPy Jacobian a relative norm error 0.0 max abs diff 0.0
+blocked NumPy Jacobian training loss relative norm error 0.0 max abs diff 0.0
+detg max relative geometry error 4.952913206808154e-15
+absO2 max relative geometry error 0.0
+detfs max relative geometry error 0.0
+R2 max relative geometry error 2.453309395751881e-14
+ric2 max relative geometry error 3.440915483439914e-13
+Degree-6 loss and held-out R2 checks passed; strict componentwise discrepancies: []

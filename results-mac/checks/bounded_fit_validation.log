@@ -1,0 +1,21 @@
+degree 5, 215 deterministic training points: all 10 feature matrices bitwise equal
+c absolute difference 0.0 relative norm difference 0.0
+a absolute difference 0.0 relative norm difference 0.0
+loss absolute difference 0.0 relative norm difference 0.0
+fitted degree 5 1 detg maximum relative difference 2.2708130104835995e-15
+fitted degree 5 1 absO2 maximum relative difference 0.0
+fitted degree 5 1 detfs maximum relative difference 0.0
+fitted degree 5 2 detg maximum relative difference 2.2708130104835995e-15
+fitted degree 5 2 absO2 maximum relative difference 0.0
+fitted degree 5 2 detfs maximum relative difference 0.0
+fitted degree 5 2 R2 maximum relative difference 5.362733171734421e-15
+fitted degree 5 2 ric2 maximum relative difference 7.713294932284261e-14
+stored degree 12 1 detg maximum relative difference 2.138943269935412e-14
+stored degree 12 1 absO2 maximum relative difference 0.0
+stored degree 12 1 detfs maximum relative difference 0.0
+stored degree 12 2 detg maximum relative difference 2.138943269935412e-14
+stored degree 12 2 absO2 maximum relative difference 0.0
+stored degree 12 2 detfs maximum relative difference 0.0
+stored degree 12 2 R2 maximum relative difference 1.0125993530219086e-13
+stored degree 12 2 ric2 maximum relative difference 7.073641469285508e-12
+all bounded-fit regression checks passed

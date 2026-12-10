@@ -1,0 +1,5 @@
+pt 0: |g-gfd|/|g| = 7.94e-09   |Ric-Ricfd|/|Ric| = 3.35e-06
+pt 1: |g-gfd|/|g| = 7.23e-08   |Ric-Ricfd|/|Ric| = 9.20e-06
+pt 2: |g-gfd|/|g| = 2.06e-08   |Ric-Ricfd|/|Ric| = 3.25e-06
+pt 3: |g-gfd|/|g| = 4.34e-07   |Ric-Ricfd|/|Ric| = 1.63e-04
+test_geometry: all checks passed

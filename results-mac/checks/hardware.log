@@ -1,0 +1,12 @@
+arm64
+ProductName:		macOS
+ProductVersion:		27.2.1
+BuildVersion:		26B131
+machdep.cpu.brand_string: Apple M1
+hw.model: Macmini9,1
+hw.ncpu: 8
+hw.physicalcpu: 8
+hw.logicalcpu: 8
+hw.memsize: 17179869184
+hw.perflevel0.physicalcpu: 4
+hw.perflevel1.physicalcpu: 4

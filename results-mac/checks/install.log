@@ -1,0 +1,33 @@
+Collecting numpy (from -r requirements.txt (line 1))
+  Downloading numpy-2.5.5-cp313-cp313-macosx_14_0_arm64.whl.metadata (6.6 kB)
+Collecting scipy (from -r requirements.txt (line 2))
+  Downloading scipy-1.18.1-cp313-cp313-macosx_14_0_arm64.whl.metadata (62 kB)
+Collecting jax (from -r requirements.txt (line 3))
+  Downloading jax-0.12.1-py3-none-any.whl.metadata (24 kB)
+Collecting mpmath (from -r requirements.txt (line 4))
+  Downloading mpmath-1.4.1-py3-none-any.whl.metadata (9.1 kB)
+Collecting jaxlib<=0.12.1,>=0.12.1 (from jax->-r requirements.txt (line 3))
+  Downloading jaxlib-0.12.1-cp313-cp313-macosx_11_0_arm64.whl.metadata (1.3 kB)
+Collecting ml_dtypes>=0.5.0 (from jax->-r requirements.txt (line 3))
+  Downloading ml_dtypes-0.7.0-cp313-cp313-macosx_10_13_universal2.whl.metadata (11 kB)
+Collecting opt_einsum (from jax->-r requirements.txt (line 3))
+  Downloading opt_einsum-3.4.0-py3-none-any.whl.metadata (6.3 kB)
+Downloading numpy-2.5.5-cp313-cp313-macosx_14_0_arm64.whl (5.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 34.4 MB/s  0:00:00
+Downloading scipy-1.18.1-cp313-cp313-macosx_14_0_arm64.whl (20.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 20.5/20.5 MB 52.3 MB/s  0:00:00
+Downloading jax-0.12.1-py3-none-any.whl (3.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.7/3.7 MB 73.0 MB/s  0:00:00
+Downloading jaxlib-0.12.1-cp313-cp313-macosx_11_0_arm64.whl (58.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 58.5/58.5 MB 82.0 MB/s  0:00:00
+Downloading mpmath-1.4.1-py3-none-any.whl (567 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 567.8/567.8 kB 40.5 MB/s  0:00:00
+Downloading ml_dtypes-0.7.0-cp313-cp313-macosx_10_13_universal2.whl (738 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 738.8/738.8 kB 37.1 MB/s  0:00:00
+Downloading opt_einsum-3.4.0-py3-none-any.whl (71 kB)
+Installing collected packages: opt_einsum, numpy, mpmath, scipy, ml_dtypes, jaxlib, jax
+
+Successfully installed jax-0.12.1 jaxlib-0.12.1 ml_dtypes-0.7.0 mpmath-1.4.1 numpy-2.5.5 opt_einsum-3.4.0 scipy-1.18.1
+
+[notice] A new release of pip is available: 26.2.2 -> 26.3.1
+[notice] To update, run: ~/Projects/calabi-yau-curvature/code/.venv/bin/python -m pip install --upgrade pip

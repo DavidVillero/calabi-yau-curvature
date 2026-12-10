@@ -1,0 +1,32 @@
+complex coefficient conversion: bitwise identical products for five shapes
+[     1.3 s] Training features: 645 points, 17 coefficients
+[     1.3 s] Training features ready; computing enrichment derivatives
+degree 6 training features compared at 645 points; 17 coefficients
+[     2.6 s] Computing weighted feature SVD
+[     2.6 s] SVD kept 14 of 17 directions; starting optimizer
+[     2.6 s] Accepted iteration 1, training loss 2.359146083e-03
+[     2.7 s] Accepted iteration 10, training loss 2.355725621e-05
+[     2.7 s] Fit complete after 14 accepted iterations, training loss 2.355725621e-05; validating and refining peak
+[     2.7 s] Computing weighted feature SVD
+[     2.7 s] SVD kept 14 of 17 directions; starting optimizer
+[     2.7 s] Accepted iteration 1, training loss 2.359146083e-03
+[     2.8 s] Accepted iteration 10, training loss 2.355725621e-05
+[     2.8 s] Fit complete after 12 accepted iterations, training loss 2.355725621e-05; validating and refining peak
+blocked NumPy Jacobian vs original c bitwise equal True
+blocked NumPy Jacobian vs original a bitwise equal True
+blocked NumPy Jacobian vs original training loss bitwise equal True
+original solver c relative norm error 1.683143146631577e-08 max abs diff 4.640502368147281e-06
+Original componentwise check (rtol=2e-8, atol=1e-9) FAILED for c
+original solver a relative norm error 4.249271877701734e-08 max abs diff 2.766949954491338e-06
+Original componentwise check (rtol=2e-8, atol=1e-9) FAILED for a
+original solver training loss relative norm error 1.625227016150268e-14 max abs diff 3.8285889215894375e-19
+blocked NumPy Jacobian c relative norm error 1.683143146631577e-08 max abs diff 4.640502368147281e-06
+blocked NumPy Jacobian a relative norm error 4.249271877701734e-08 max abs diff 2.766949954491338e-06
+blocked NumPy Jacobian training loss relative norm error 1.625227016150268e-14 max abs diff 3.8285889215894375e-19
+detg max relative geometry error 1.1226524280767405e-08
+absO2 max relative geometry error 0.0
+detfs max relative geometry error 0.0
+R2 max relative geometry error 1.3661684086110907e-08
+ric2 max relative geometry error 8.927122206600437e-08
+Original componentwise check (rtol=2e-8, atol=1e-10) FAILED for ric2
+Degree-6 loss and held-out R2 checks passed; strict componentwise discrepancies: ['c', 'a', 'ric2']

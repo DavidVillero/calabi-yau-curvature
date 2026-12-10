@@ -1,0 +1,12 @@
+psi0.9_k12_default OK
+psi0.8_k14_default OK
+psi0.9_k14_default OK
+psi0.95_k14_default OK
+psi0.8_k16_default OK
+psi0.9_k16_default OK
+psi0.95_k16_default OK
+psi0.9_k16_eps0.7 OK
+psi0.9_k16_eps1.4 OK
+psi0.9_k16_wnear0.15 OK
+psi0.9_k16_wnear0.6 OK
+All eleven requested fit records, individual logs and coefficient pickles verified. Tracked tree and clone HEAD verified.

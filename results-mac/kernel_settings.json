@@ -1,0 +1,8 @@
+{
+  "native_features": true,
+  "native_jacobian": true,
+  "reference_run": {
+    "psi": 0.8,
+    "degree": 14
+  }
+}

@@ -1,0 +1,45 @@
+Driver: ~/Projects/calabi-yau-curvature/code/results-mac/bounded_fit.py
+Setup: wnear0.6
+Projection: ψ = 0.9, k = 16, wnear0.6 — 0.07 h, from the measured 264.1 s at ψ = 0.9, k = 16 multiplied by 1.00.
+[     0.0 s] Native orbit features=1; native coefficient Jacobian=1
+[     0.0 s] Sampling global and near-node points
+psi=0.9: eps_s=0.00815  core amplitude estimate a = 2.755 * k
+[     7.7 s] Training features: 22500 points, 1424 coefficients
+[    26.4 s] Training features ready; computing enrichment derivatives
+[    35.7 s] Computing weighted feature SVD
+[    40.3 s] SVD kept 585 of 1424 directions; starting optimizer
+[    45.1 s] Accepted iteration 1, training loss 3.126512877e-03
+[    56.1 s] Accepted iteration 10, training loss 2.155963365e-07
+[    70.4 s] Accepted iteration 20, training loss 2.041577867e-07
+[    83.9 s] Accepted iteration 30, training loss 1.952803579e-07
+[    98.3 s] Accepted iteration 40, training loss 1.848970931e-07
+[   112.7 s] Accepted iteration 50, training loss 1.781026772e-07
+[   127.1 s] Accepted iteration 60, training loss 1.696487291e-07
+[   141.6 s] Accepted iteration 70, training loss 1.650515283e-07
+[   155.1 s] Accepted iteration 80, training loss 1.588401947e-07
+[   169.6 s] Accepted iteration 90, training loss 1.542893754e-07
+[   184.3 s] Accepted iteration 100, training loss 1.501148587e-07
+[   198.7 s] Accepted iteration 110, training loss 1.460645671e-07
+[   212.1 s] Accepted iteration 120, training loss 1.430505071e-07
+[   212.1 s] Fit complete after 120 accepted iterations, training loss 1.430505071e-07; stop reason: iteration cap; validating and refining peak
+psi=0.9 k=16 n_w=3 eps_s=0.00815 a=[  29.9177 -359.8074 1452.5033]  sigma=2.3e-04  core |dlog eta| rms 4.6e-04 max 1.8e-03  S3 rho [92.706, 92.908]  peak 92.915  predicted 92.810  |Ric|/|Rm| on S3 3.7e-03  (258s)
+real 267.91
+user 475.10
+sys 8.17
+          6995394560  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1730135  page reclaims
+                 129  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1153  voluntary context switches
+              413661  involuntary context switches
+       3923828093459  instructions retired
+       1339965838813  cycles elapsed
+          7535581592  peak memory footprint

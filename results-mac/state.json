@@ -1,0 +1,156 @@
+{
+  "status": "**All 11 fits completed. The default gap shrank at each degree for all three ψ values. At ψ = 0.9 the degree-16 setup spread was about six times the remaining default gap.** Every projected run was below six hours. The longest measured run took 7 min 4 s, and the largest peak RSS was 6.67 GiB.",
+  "checks": [
+    "Both test_geometry.py and test_enrich.py exited successfully and printed “all checks passed.” The logs are in checks/.",
+    "The independent 40-digit period calculation gives 35.048189625719, 92.667583626574 and 238.91547902903 at ψ = 0.8, 0.9 and 0.95.",
+    "NumPy 2.5.5 reports Accelerate for BLAS and LAPACK. JAX 0.12.1 evaluated 1 + 2⁻⁴⁰ in float64 on CpuDevice(0) and retained the increment. SciPy is 1.18.1.",
+    "The reproduction passes if the refined peak lies within 0.10 of 93.65. This tolerance is about one tenth of the archived gap to the period prediction.",
+    "Degree 12 at ψ = 0.9 gave 93.655523 against 93.65 (difference +0.005523). The reproduction passed.",
+    "The final audit matched every CSV peak, prediction, gap, residual, wall time and peak RSS to its source. All 11 pickles contain finite coefficients. The tracked repository files and clone revision passed the final integrity check. [Output audit](checks/output_audit.log)"
+  ],
+  "notes": [
+    "Fresh checkout at cebd02b1102318c483598f8e3965e8fbafb2ae38. The dependency manifest is requirements.txt at the repository root. It was installed into code/.venv for arm64.",
+    "The reproduction uses the original src/enrich_run.py with its working directory in results-mac/pickles/ because relative output from src/ would overwrite the archived coefficients. Logs and fitted pickles share a filename stem.",
+    "One fit runs at a time with access to all eight cores and system-managed memory. VECLIB_MAXIMUM_THREADS=8, OMP_NUM_THREADS=8, JAX_PLATFORMS=cpu and JAX_ENABLE_X64=1. Peak memory is the Mac time utility’s maximum resident set size.",
+    "Default settings are three enrichment terms, seed 5, MORSE=1, PDEC=8, WNEAR=0.3, A0=1 and eps_factor=1. Table predictions come from checks/verify_periods.log. The native driver and its raw pickles also report a Monte Carlo prediction.",
+    "The degree-14 and degree-16 training feature matrices alone occupy 2.21 and 4.77 GiB. The higher-degree runner in bounded_fit.py constructs training derivatives in 256-point blocks, evaluates the Jacobian in 512-point blocks, releases unused SVD arrays and caches the sparse polynomial coefficient matrix for the peak search. These changes reduce temporary memory on the 16 GiB Mac. Sampling, weights, SVD cutoff, optimizer stopping rules and search starts follow the repository code.",
+    "native_features.c builds each point’s orbit sums independently using Apple’s multicore Dispatch library. On this arm64 NumPy build, the feature check found identical values at degrees 5, 10, 12, 14 and 16. A separate held-out check of sparse evaluation with archived degree-12 coefficients found a maximum relative curvature difference of 1.02 × 10⁻¹³. See checks/native_features.log and checks/bounded_fit_validation.log.",
+    "Runtime estimates scale measured time by the number of monomial pairs (27,590, 76,680 and 190,605 at degrees 12, 14 and 16). When ψ differs, estimates also apply the relative degree-12 times in the repository logs. Each new default measurement recalibrates subsequent estimates. A variant at the same ψ and degree uses the measured default time.",
+    "The polynomial solve retains directions above the repository’s relative singular-value threshold of 10⁻⁹. At ψ = 0.9 the default fits retained 339 of 660 directions at degree 14 and 588 of 1,424 at degree 16. The degree comparison includes this regularization and the iteration budget."
+  ],
+  "completed": [
+    {
+      "psi": 0.9,
+      "k": 12,
+      "setup": "default",
+      "pred": 92.667583626574,
+      "seconds": 240.26,
+      "rss_bytes": 2407776256,
+      "peak": 93.65552307951252,
+      "sigma": 0.0004331067571031015,
+      "core_rms": 0.001222388373202063
+    },
+    {
+      "psi": 0.8,
+      "k": 14,
+      "setup": "default",
+      "pred": 35.048189625719,
+      "seconds": 423.59,
+      "rss_bytes": 3379871744,
+      "peak": 35.317865023536925,
+      "sigma": 0.00016225419376423499,
+      "core_rms": 0.0003894250872511741
+    },
+    {
+      "psi": 0.9,
+      "k": 14,
+      "setup": "default",
+      "pred": 92.667583626574,
+      "seconds": 145.06,
+      "rss_bytes": 3680845824,
+      "peak": 93.36895289714265,
+      "sigma": 0.00028500466967558565,
+      "core_rms": 0.0008779798124811234
+    },
+    {
+      "psi": 0.95,
+      "k": 14,
+      "setup": "default",
+      "pred": 238.91547902903,
+      "seconds": 135.99,
+      "rss_bytes": 3507142656,
+      "peak": 240.19230331838915,
+      "sigma": 0.0003463339109224231,
+      "core_rms": 0.0012033320468941456
+    },
+    {
+      "psi": 0.8,
+      "k": 16,
+      "setup": "default",
+      "pred": 35.048189625719,
+      "seconds": 268.36,
+      "rss_bytes": 6931349504,
+      "peak": 35.26219930515884,
+      "sigma": 9.243327407098206e-05,
+      "core_rms": 0.0002089427651322064
+    },
+    {
+      "psi": 0.9,
+      "k": 16,
+      "setup": "default",
+      "pred": 92.667583626574,
+      "seconds": 264.07,
+      "rss_bytes": 6912917504,
+      "peak": 92.98437880151657,
+      "sigma": 0.00017851879043346045,
+      "core_rms": 0.0005012367392522177
+    },
+    {
+      "psi": 0.95,
+      "k": 16,
+      "setup": "default",
+      "pred": 238.91547902903,
+      "seconds": 267.86,
+      "rss_bytes": 6800687104,
+      "peak": 239.91205161700063,
+      "sigma": 0.0002498032408418657,
+      "core_rms": 0.0009321701857364176
+    },
+    {
+      "psi": 0.9,
+      "k": 16,
+      "setup": "eps0.7",
+      "pred": 92.667583626574,
+      "seconds": 274.05,
+      "rss_bytes": 7002898432,
+      "peak": 92.076903402195,
+      "sigma": 0.0001579877138005901,
+      "core_rms": 0.0004732942151913065
+    },
+    {
+      "psi": 0.9,
+      "k": 16,
+      "setup": "eps1.4",
+      "pred": 92.667583626574,
+      "seconds": 274.86,
+      "rss_bytes": 7164903424,
+      "peak": 93.99814531984822,
+      "sigma": 0.0003169414047244668,
+      "core_rms": 0.000798015515607476
+    },
+    {
+      "psi": 0.9,
+      "k": 16,
+      "setup": "wnear0.15",
+      "pred": 92.667583626574,
+      "seconds": 272.06,
+      "rss_bytes": 6933299200,
+      "peak": 93.08515376694946,
+      "sigma": 0.00014955005367726725,
+      "core_rms": 0.0005682107991372567
+    },
+    {
+      "psi": 0.9,
+      "k": 16,
+      "setup": "wnear0.6",
+      "pred": 92.667583626574,
+      "seconds": 267.91,
+      "rss_bytes": 6995394560,
+      "peak": 92.91543578419231,
+      "sigma": 0.000227699528529734,
+      "core_rms": 0.00045587158713477683
+    }
+  ],
+  "projections": [
+    "ψ = 0.8, k = 14, default — 0.28 h, from the measured 240.3 s at ψ = 0.9, k = 12 multiplied by 4.25.",
+    "ψ = 0.9, k = 14, default — 0.08 h, from the measured 423.6 s at ψ = 0.8, k = 14 multiplied by 0.65.",
+    "ψ = 0.95, k = 14, default — 0.04 h, from the measured 145.1 s at ψ = 0.9, k = 14 multiplied by 1.05.",
+    "ψ = 0.8, k = 16, default — 0.29 h, from the measured 423.6 s at ψ = 0.8, k = 14 multiplied by 2.49.",
+    "ψ = 0.9, k = 16, default — 0.05 h, from the measured 268.4 s at ψ = 0.8, k = 16 multiplied by 0.65.",
+    "ψ = 0.95, k = 16, default — 0.08 h, from the measured 264.1 s at ψ = 0.9, k = 16 multiplied by 1.05.",
+    "ψ = 0.9, k = 16, eps0.7 — 0.07 h, from the measured 264.1 s at ψ = 0.9, k = 16 multiplied by 1.00.",
+    "ψ = 0.9, k = 16, eps1.4 — 0.07 h, from the measured 264.1 s at ψ = 0.9, k = 16 multiplied by 1.00.",
+    "ψ = 0.9, k = 16, wnear0.15 — 0.07 h, from the measured 264.1 s at ψ = 0.9, k = 16 multiplied by 1.00.",
+    "ψ = 0.9, k = 16, wnear0.6 — 0.07 h, from the measured 264.1 s at ψ = 0.9, k = 16 multiplied by 1.00."
+  ]
+}

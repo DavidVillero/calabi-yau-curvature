@@ -1,0 +1,21 @@
+In progress. Running ψ = 0.8, degree 14, setup default.
+Completed psi0.8_k14_default.
+In progress. Running ψ = 0.9, degree 14, setup default.
+Completed psi0.9_k14_default.
+In progress. Running ψ = 0.95, degree 14, setup default.
+Completed psi0.95_k14_default.
+In progress. Running ψ = 0.8, degree 16, setup default.
+Completed psi0.8_k16_default.
+In progress. Running ψ = 0.9, degree 16, setup default.
+Completed psi0.9_k16_default.
+In progress. Running ψ = 0.95, degree 16, setup default.
+Completed psi0.95_k16_default.
+In progress. Running ψ = 0.9, degree 16, setup eps0.7.
+Completed psi0.9_k16_eps0.7.
+In progress. Running ψ = 0.9, degree 16, setup eps1.4.
+Completed psi0.9_k16_eps1.4.
+In progress. Running ψ = 0.9, degree 16, setup wnear0.15.
+Completed psi0.9_k16_wnear0.15.
+In progress. Running ψ = 0.9, degree 16, setup wnear0.6.
+Completed psi0.9_k16_wnear0.6.
+Completed the scheduled series with 11 measured fits.

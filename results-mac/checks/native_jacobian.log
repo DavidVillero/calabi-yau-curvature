@@ -1,0 +1,5 @@
+seeded Hermitian n=1: (5, 23), max abs 0.000e+00; max abs / peak 0.000e+00; exact values 115/115; NumPy 0.0000 s; native 0.0001 s
+expanded lower-half and transposed inverse: (5, 23), max abs 0.000e+00; max abs / peak 0.000e+00; exact values 115/115; NumPy 0.0000 s; native 0.0000 s
+seeded Hermitian n=3: (255, 492), max abs 0.000e+00; max abs / peak 0.000e+00; exact values 125460/125460; NumPy 0.0188 s; native 0.0012 s
+Dwork quintic k=6 psi=.9: (35, 17), max abs 0.000e+00; max abs / peak 0.000e+00; exact values 595/595; NumPy 0.0002 s; native 0.0003 s
+All checks passed.

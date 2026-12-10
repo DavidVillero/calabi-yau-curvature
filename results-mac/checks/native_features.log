@@ -1,0 +1,8 @@
+Architecture: arm64; NumPy 2.5.5; SciPy 1.18.1
+Seed 15907. Stock Basis.features vs native on four ordered derivative pairs, independent complex normal inputs, one strided and transposed. Timings illustrative only.
+k=5 rows=23 orbits=10 members=196 max |delta|=0 max |output|=80.43 unequal entries=0 stock=0.0004652s native=0.0006996s
+k=10 rows=37 orbits=119 members=8581 max |delta|=0 max |output|=302.3 unequal entries=0 stock=0.009653s native=0.00169s
+k=12 rows=16 orbits=290 members=27590 max |delta|=0 max |output|=297.9 unequal entries=0 stock=0.01562s native=0.001515s
+k=14 rows=9 orbits=660 members=76680 max |delta|=0 max |output|=292.3 unequal entries=0 stock=0.0292s native=0.001594s
+k=16 rows=3 orbits=1424 members=190605 max |delta|=0 max |output|=294.2 unequal entries=0 stock=0.02151s native=0.002366s
+All output values matched exactly.
