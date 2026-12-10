@@ -1,3 +1,21 @@
+# Errata (10 Dec 2026, after independent review)
+
+The working log below is kept as written. These corrections take precedence over it:
+
+1. **"Upper bounds" is wrong.** Fitted peaks are not upper bounds on the exact peak. The enriched ψ = 0.7
+   peak rose with degree, and a rational-profile fit at ψ = 0.95 gave 238.10, below the prediction.
+   Fit-to-fit variation is comparable to the reported gaps.
+2. **Predictions now use exact periods.** m_Ω from the analytic Hodge pairing (Monte Carlo was ~0.2% high).
+   Quintic gaps become +0.90%, +1.06%, +0.76% at ψ = 0.8, 0.9, 0.95 (predictions 35.048, 92.668, 238.915).
+3. **Morse count.** Σ(−1)^index·size = 24 held for ψ ≤ 0.7 only; at ψ = 0.8 it was −360, 24, −480 at
+   degrees 8, 10, 12, and −1,632 at ψ = 0.9 (degree 12, incomplete search).
+4. **Symmetric points.** Only points whose stabiliser fixes no tangent direction are forced to be critical.
+   Points on curves such as Z₃ = 0 have symmetry but need not be critical.
+5. **"15 times"** refers to |Rm|², not |Rm| (about 3.9).
+6. **test_enrich.py** used a reference potential without the (1−s)⁸ cutoff and had no assertions; fixed.
+7. **Novelty.** Headrick–Wiseman's comparison was quantitative (Fig. 5), and Cui–Gray measured curvature
+   maxima on both Dwork families. See README, Status.
+
 # Curvature extrema of the Ricci-flat metric on the Fermat quartic K3
 
 X = {Z0⁴ + Z1⁴ + Z2⁴ + Z3⁴ = 0} ⊂ CP³, Kähler class 2π·H.

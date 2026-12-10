@@ -83,5 +83,8 @@ if __name__ == '__main__':
             return np.log(np.linalg.det(metric(bilinear(md, C, HOL[:3]))).real)
         gfd = ddbar_fd(K, Z, ch, n, 1e-4)
         ricfd = -ddbar_fd(logdet, Z, ch, n, 1e-3)
+        eg = np.abs(g[n]-gfd).max()/np.abs(g[n]).max(); er = np.abs(Ric[n]-ricfd).max()/np.abs(Ric[n]).max()
+        assert eg < 1e-5 and er < 1e-3, (n, eg, er)
         print(f'pt {n}: |g-gfd|/|g| = {np.abs(g[n]-gfd).max()/np.abs(g[n]).max():.2e}   '
               f'|Ric-Ricfd|/|Ric| = {np.abs(Ric[n]-ricfd).max()/np.abs(Ric[n]).max():.2e}')
+    print('test_geometry: all checks passed')

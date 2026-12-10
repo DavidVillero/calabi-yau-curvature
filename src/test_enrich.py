@@ -6,6 +6,7 @@ from quintic_scan import s3_points
 # 1. Kp vs direct formula, and derivative continuity at the switch
 kp = kp_of_tau(3)
 for t in [1.05, 1.2, 1.39, 1.41, 2.0, 50.0]:
+    assert abs(float(Kp(t)) - float(kp(t))) < 1e-12
     print(t, float(Kp(t)), float(kp(t)), [float(x) for x in (jax.grad(Kp)(t), jax.grad(jax.grad(Kp))(t), jax.grad(jax.grad(jax.grad(Kp)))(t))])
 print('Kp(1)=', float(Kp(1.0)), 'Kp(0.9)=', float(Kp(0.9)))
 # 2. s on the vanishing S^3
@@ -22,7 +23,7 @@ def Phi(zpts, m):   # potential itself by numerical quadrature of phi' from s=0.
     out = 0
     for x, w_ in zip(xs, ws):
         u = s*(x+1)/2
-        out = out + w_*s/2 * u**m * np.asarray(Kp(jnp.asarray(u/enr.eps)))
+        out = out + w_*s/2 * u**m * (1 - u)**8 * np.asarray(Kp(jnp.asarray(u/enr.eps)))   # same profile as enrich.py (p = 8)
     return out.sum(1)
 def move(n, d):
     z = Z[n].copy(); loc, ie = ch['loc'][n], ch['ie'][n]
@@ -43,4 +44,7 @@ for n in range(len(Z)):
                         pts = np.array([move(n, s1*ea+s2*eb) for s1 in (1,-1) for s2 in (1,-1)])
                         f = Phi(pts, m); val += ca*cb*(f[0]-f[1]-f[2]+f[3])/(4*h*h)
                 fd[a,b] = val/4
-        print(n, m, 'rel err dd-bar %.1e' % (np.abs(fd - X[n,m]).max()/np.abs(X[n,m]).max()), ' |X| %.2e' % np.abs(X[n,m]).max())
+        err = np.abs(fd - X[n,m]).max()/np.abs(X[n,m]).max()
+        print(n, m, 'rel err dd-bar %.1e' % err, ' |X| %.2e' % np.abs(X[n,m]).max())
+        assert err < 1e-4, f'enrichment dd-bar mismatch at point {n}, term {m}: {err:.1e}'
+print('test_enrich: all checks passed')

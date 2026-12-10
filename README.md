@@ -23,33 +23,44 @@ The constants come from the local models alone; nothing is fitted.
 
 | ψ   | measured | predicted | gap   |
 |-----|----------|-----------|-------|
-| 0.5 | 5.97     | 5.90      | 1.2%  |
-| 0.6 | 7.96     | 7.92      | 0.55% |
-| 0.7 | 11.35    | 11.29     | 0.48% |
-| 0.8 | 18.15    | 18.07     | 0.44% |
+| 0.5 | 5.971    | 5.902     | +1.18% |
+| 0.6 | 7.959    | 7.915     | +0.56% |
+| 0.7 | 11.346   | 11.291    | +0.49% |
+| 0.8 | 18.148   | 18.069    | +0.44% |
 
 **Quintic family** Σ Zᵢ⁵ − 5ψ ∏ Zᵢ = 0 (125 conifold points at ψ = 1), conifold-enriched fits, degree 12:
 
 | ψ    | measured | predicted | gap  |
 |------|----------|-----------|------|
-| 0.8  | 35.36    | 35.09     | 0.8% |
-| 0.9  | 93.65    | 92.81     | 0.9% |
-| 0.95 | 240.7    | 239.3     | 0.6% |
+| 0.8  | 35.363   | 35.048    | +0.90% |
+| 0.9  | 93.654   | 92.668    | +1.06% |
+| 0.95 | 240.727  | 238.915   | +0.76% |
 
-The quintic values fall toward the prediction as the polynomial degree increases, so they are upper
-bounds. Near the nodes the fitted metrics have |Ric|/|Rm| of 0.5–1.2%, so the remaining gap is within the
-accuracy of the numerics.
+Predictions use exact periods: the vanishing-sphere period from the ₄F₃ fundamental period and
+m_Ω from the analytic Hodge pairing (`src/verify_periods.py`). "Measured" is the largest curvature found
+on one particular fitted metric (K3: degree 10, degree 12 at ψ = 0.8; quintic: conifold-enriched, degree 12).
 
-Also included: the critical points of |Rm|² on the Fermat quartic (maximum on an orbit of 192 points with
-all |Zᵢ| equal, minimum at the 24 most symmetric points), and how they reorganise along the family.
-The Morse count Σ(−1)^index = 24 = χ(K3) holds throughout.
+These are comparisons with fitted metrics, not error bars on the exact Ricci-flat peak. The fitted values
+are **not** upper bounds: at ψ = 0.7 the enriched peak rose with degree (19.71 → 19.83), and a fit at
+ψ = 0.95 using a different radial profile in place of the conifold one gave 238.10, *below* the
+prediction. Variation between fitting methods is comparable to the gaps, so neither their size nor their
+sign should be read as geometry.
+
+Also included: candidate critical points of |Rm|² on the Fermat quartic (largest value found on an orbit
+of 192 points with all |Zᵢ| equal, smallest at the 24 most symmetric points, a ratio of about 15 in |Rm|²
+or 3.9 in |Rm|), and how they reorganise along the family. The signed Morse count of the orbits found was
+24 = χ(K3) at every scan point with ψ ≤ 0.7, but not at ψ ≥ 0.8, where the searches were incomplete. A
+symmetric point is forced to be critical only when its stabiliser fixes no tangent direction; that holds
+for the six orbits listed in `NOTES.md`, not for every point with symmetry.
 
 ## Checks
 
 - Euler number of K3 from ∫|Rm|²: 23.92 ± 0.07 (exact 24)
 - c₂·H of the quintic from ∫|Rm|²: 49.7 (exact 50)
-- Sphere period vs hypergeometric closed form: agrees to 8 digits
-- Finite-difference checks of the metric, Ricci and conifold terms (`test_*.py`)
+- Sphere period: quadrature agrees with the ₄F₃ closed form to 2×10⁻⁹ (quintic) and 8 digits (K3)
+- m_Ω: Monte Carlo sits about 0.2% above the analytic Hodge pairing; predictions use the analytic value
+- Finite-difference checks of the metric, Ricci and conifold terms, with assertions
+  (`test_geometry.py`, `test_enrich.py`)
 
 ## Layout
 
@@ -87,12 +98,21 @@ python3 enrich_run.py 0.9 8,10 3       # quintic, conifold-enriched fit (degree 
 
 ## Status
 
-This is numerical evidence, not a proof. The physics behind the local models is classical
-(Gibbons–Pope, Page, Kobayashi, Hein–Sun and others); the explicit formula along these families and its
-quantitative test appear to be new, but have not been reviewed by specialists. Corrections and pointers to
-prior work are welcome via issues.
+This is numerical evidence, not a proof, and the comparison has no error bar on the exact metric.
 
-The code, derivations and literature search were done with Claude (Anthropic).
+Prior work is closer than this repository first claimed. Headrick and Wiseman (hep-th/0506129, Fig. 5)
+compared the numerical curvature maximum on a Kummer K3 quantitatively with an area-matched Eguchi–Hanson
+metric. Cui and Gray (arXiv:1912.11068) measured curvature maxima on both of these Dwork families. Benabida
+(2026) proves polyhomogeneous expansions for smoothings of Calabi–Yau conifolds, which makes the leading
+ratio ρ_max/ρ_pred → 1 a candidate corollary. What appears to be new here is the explicit period-normalised
+benchmark along these two families, not the underlying idea.
+
+Open question: after the period dependence is removed, does a finite-distance correction survive a change of
+numerical method (radial profile, width, search start)? Corrections and pointers are welcome via issues.
+
+The code, derivations and literature search were done with Claude (Anthropic). An independent AI-assisted
+review (Dec 2026) checked the constants, periods and curvature code, and found the errors listed in
+`NOTES.md` under Errata.
 
 ## License
 
