@@ -1,0 +1,238 @@
+
+psi=0.020 k=8 M=71  sigma=1.6e-05  euler=24.05  sampled rho range [0.1944, 2.8883]  (85s)
+   rho=   2.90068  index=4  size=  96  hits= 16  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.388
+   rho=   2.89411  index=4  size=  96  hits=  7  |Z| sorted=[0.990 0.990 1.000 1.000]  node-dist=0.547
+   rho=   2.82511  index=3  size= 384  hits= 32  |Z| sorted=[0.993 0.993 1.000 1.000]  node-dist=0.428
+   rho=   1.84372  index=2  size= 128  hits=  6  |Z| sorted=[0.765 0.765 0.765 1.000]  node-dist=0.377
+   rho=   1.66779  index=2  size= 128  hits= 12  |Z| sorted=[0.755 0.755 0.755 1.000]  node-dist=0.632
+   rho=   0.27986  index=2  size= 128  hits= 27  |Z| sorted=[3.004e-09 1.000e+00 1.000e+00 1.000e+00]  node-dist=0.662
+   rho=   0.27187  index=1  size= 192  hits=111  |Z| sorted=[0.008 0.841 0.841 1.000]  node-dist=0.643
+   rho=   0.19349  index=0  size=  24  hits= 89  |Z| sorted=[2.719e-12 6.476e-12 1.000e+00 1.000e+00]  node-dist=0.859
+   Morse sum = 24   (critical orbits: 8, converged 300/300)
+
+psi=0.050 k=8 M=71  sigma=1.7e-05  euler=24.04  sampled rho range [0.1933, 2.9077]  (90s)
+   rho=   2.92067  index=4  size=  96  hits= 16  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.380
+   rho=   2.89007  index=4  size= 192  hits=  6  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.472
+   rho=   2.87927  index=3  size=  96  hits=  4  |Z| sorted=[0.975 0.975 1.000 1.000]  node-dist=0.545
+   rho=   2.84783  index=3  size= 384  hits= 32  |Z| sorted=[0.983 0.983 1.000 1.000]  node-dist=0.415
+   rho=   1.98455  index=2  size= 128  hits=  7  |Z| sorted=[0.772 0.772 0.772 1.000]  node-dist=0.370
+   rho=   1.54403  index=2  size= 128  hits= 14  |Z| sorted=[0.748 0.748 0.748 1.000]  node-dist=0.631
+   rho=   0.27861  index=2  size= 128  hits= 31  |Z| sorted=[8.479e-09 1.000e+00 1.000e+00 1.000e+00]  node-dist=0.662
+   rho=   0.27042  index=1  size= 192  hits=106  |Z| sorted=[0.019 0.840 0.840 1.000]  node-dist=0.646
+   rho=   0.19242  index=0  size=  24  hits= 92  |Z| sorted=[3.962e-12 7.772e-12 1.000e+00 1.000e+00]  node-dist=0.859
+   Morse sum = 24   (critical orbits: 9, converged 308/308)
+
+psi=0.200 k=8 M=71  sigma=2.4e-05  euler=24.01  sampled rho range [0.1747, 3.2665]  (88s)
+   rho=   3.28975  index=4  size=  96  hits=  6  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.342
+   rho=   3.26201  index=4  size= 192  hits=  5  |Z| sorted=[0.941 0.941 1.000 1.000]  node-dist=0.361
+   rho=   3.25763  index=3  size= 384  hits= 37  |Z| sorted=[0.944 0.944 1.000 1.000]  node-dist=0.355
+   rho=   2.83015  index=2  size= 128  hits=  3  |Z| sorted=[0.808 0.808 0.808 1.000]  node-dist=0.338
+   rho=   2.62422  index=3  size=  96  hits=  7  |Z| sorted=[0.905 0.905 1.000 1.000]  node-dist=0.536
+   rho=   1.01698  index=2  size= 128  hits= 27  |Z| sorted=[0.714 0.714 0.714 1.000]  node-dist=0.628
+   rho=   0.25678  index=2  size= 128  hits= 48  |Z| sorted=[2.016e-08 1.000e+00 1.000e+00 1.000e+00]  node-dist=0.662
+   rho=   0.24548  index=1  size= 192  hits= 93  |Z| sorted=[0.070 0.833 0.833 1.000]  node-dist=0.660
+   rho=   0.17394  index=0  size=  24  hits= 83  |Z| sorted=[1.434e-12 4.004e-12 1.000e+00 1.000e+00]  node-dist=0.859
+   Morse sum = 24   (critical orbits: 9, converged 309/309)
+
+psi=0.300 k=8 M=71  sigma=3.0e-05  euler=24.00  sampled rho range [0.1520, 3.8037]  (75s)
+   rho=   3.82875  index=4  size= 192  hits=  8  |Z| sorted=[0.927 0.927 1.000 1.000]  node-dist=0.324
+   rho=   3.82044  index=4  size=  96  hits=  8  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.317
+   rho=   3.81824  index=3  size= 384  hits= 26  |Z| sorted=[0.954 0.954 1.000 1.000]  node-dist=0.319
+   rho=   3.57604  index=2  size= 128  hits=  5  |Z| sorted=[0.833 0.833 0.833 1.000]  node-dist=0.314
+   rho=   2.31061  index=3  size=  96  hits= 13  |Z| sorted=[0.863 0.863 1.000 1.000]  node-dist=0.532
+   rho=   0.73985  index=2  size= 128  hits= 27  |Z| sorted=[0.693 0.693 0.693 1.000]  node-dist=0.626
+   rho=   0.22913  index=2  size= 128  hits= 61  |Z| sorted=[1.790e-08 1.000e+00 1.000e+00 1.000e+00]  node-dist=0.662
+   rho=   0.21505  index=1  size= 192  hits= 76  |Z| sorted=[0.097 0.824 0.824 1.000]  node-dist=0.669
+   rho=   0.15135  index=0  size=  24  hits= 85  |Z| sorted=[2.605e-12 4.598e-12 1.000e+00 1.000e+00]  node-dist=0.859
+   Morse sum = 24   (critical orbits: 9, converged 309/309)
+
+psi=0.400 k=8 M=71  sigma=3.5e-05  euler=23.97  sampled rho range [0.1240, 4.6494]  (73s)
+   rho=   4.69029  index=4  size= 192  hits=  6  |Z| sorted=[0.924 0.924 1.000 1.000]  node-dist=0.293
+   rho=   4.65699  index=3  size= 384  hits= 26  |Z| sorted=[0.944 0.960 0.960 1.000]  node-dist=0.290
+   rho=   4.65333  index=2  size=  96  hits=  5  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.290
+   rho=   4.55602  index=2  size= 128  hits=  6  |Z| sorted=[0.858 0.858 0.858 1.000]  node-dist=0.289
+   rho=   1.91723  index=3  size=  96  hits= 15  |Z| sorted=[0.823 0.823 1.000 1.000]  node-dist=0.528
+   rho=   0.51499  index=2  size= 128  hits= 24  |Z| sorted=[0.673 0.673 0.673 1.000]  node-dist=0.626
+   rho=   0.19316  index=2  size= 128  hits= 68  |Z| sorted=[8.247e-08 1.000e+00 1.000e+00 1.000e+00]  node-dist=0.662
+   rho=   0.17708  index=1  size= 192  hits= 65  |Z| sorted=[0.119 0.813 0.813 1.000]  node-dist=0.676
+   rho=   0.12343  index=0  size=  24  hits= 94  |Z| sorted=[7.569e-12 9.753e-12 1.000e+00 1.000e+00]  node-dist=0.859
+   Morse sum = 24   (critical orbits: 9, converged 309/309)
+
+psi=0.500 k=8 M=71  sigma=4.7e-05  euler=23.88  sampled rho range [0.0935, 5.9470]  (70s)
+   rho=   5.97712  index=4  size= 192  hits= 15  |Z| sorted=[0.929 0.929 1.000 1.000]  node-dist=0.263
+   rho=   5.94497  index=3  size= 384  hits= 21  |Z| sorted=[0.914 0.933 0.933 1.000]  node-dist=0.262
+   rho=   5.92651  index=2  size=  96  hits=  1  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.262
+   rho=   5.91935  index=2  size= 128  hits=  4  |Z| sorted=[0.882 0.882 0.882 1.000]  node-dist=0.261
+   rho=   1.48085  index=3  size=  96  hits= 21  |Z| sorted=[0.786 0.786 1.000 1.000]  node-dist=0.526
+   rho=   0.33784  index=2  size= 128  hits= 28  |Z| sorted=[0.654 0.654 0.654 1.000]  node-dist=0.626
+   rho=   0.15164  index=2  size= 128  hits= 74  |Z| sorted=[8.107e-08 1.000e+00 1.000e+00 1.000e+00]  node-dist=0.662
+   rho=   0.13527  index=1  size= 192  hits= 49  |Z| sorted=[0.137 0.801 0.801 1.000]  node-dist=0.683
+   rho=   0.09307  index=0  size=  24  hits= 96  |Z| sorted=[9.069e-12 1.472e-11 1.000e+00 1.000e+00]  node-dist=0.859
+   Morse sum = 24   (critical orbits: 9, converged 309/309)
+
+psi=0.600 k=8 M=71  sigma=1.0e-04  euler=23.83  sampled rho range [0.0634, 7.9748]  (75s)
+   rho=   7.98445  index=4  size= 192  hits= 18  |Z| sorted=[0.938 0.938 1.000 1.000]  node-dist=0.233
+   rho=   7.97427  index=3  size= 384  hits= 15  |Z| sorted=[0.906 0.919 0.919 1.000]  node-dist=0.232
+   rho=   7.97322  index=2  size= 128  hits=  2  |Z| sorted=[0.907 0.907 0.907 1.000]  node-dist=0.232
+   rho=   7.93738  index=2  size=  96  hits=  1  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.232
+   rho=   1.04085  index=3  size=  96  hits= 19  |Z| sorted=[0.752 0.752 1.000 1.000]  node-dist=0.524
+   rho=   0.20406  index=2  size= 128  hits= 31  |Z| sorted=[0.637 0.637 0.637 1.000]  node-dist=0.626
+   rho=   0.10791  index=2  size= 128  hits= 76  |Z| sorted=[9.827e-08 1.000e+00 1.000e+00 1.000e+00]  node-dist=0.662
+   rho=   0.09337  index=1  size= 192  hits= 53  |Z| sorted=[0.153 0.788 0.788 1.000]  node-dist=0.689
+   rho=   0.06300  index=0  size=  24  hits= 92  |Z| sorted=[3.720e-12 1.187e-11 1.000e+00 1.000e+00]  node-dist=0.859
+   Morse sum = 24   (critical orbits: 9, converged 307/309)
+
+psi=0.700 k=8 M=71  sigma=3.0e-04  euler=23.55  sampled rho range [0.0359, 11.4241]  (78s)
+   rho=  11.47594  index=4  size= 128  hits= 23  |Z| sorted=[0.931 0.931 0.931 1.000]  node-dist=0.199
+   rho=  11.45877  index=3  size= 384  hits=  8  |Z| sorted=[0.954 0.954 1.000 1.000]  node-dist=0.199
+   rho=  11.45840  index=2  size= 192  hits=  2  |Z| sorted=[0.951 0.951 1.000 1.000]  node-dist=0.199
+   rho=  11.43751  index=2  size=  96  hits=  1  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.199
+   rho=   0.63838  index=3  size=  96  hits= 18  |Z| sorted=[0.722 0.722 1.000 1.000]  node-dist=0.524
+   rho=   0.10895  index=2  size= 128  hits= 22  |Z| sorted=[0.620 0.620 0.620 1.000]  node-dist=0.627
+   rho=   0.06597  index=2  size= 128  hits= 72  |Z| sorted=[8.198e-08 1.000e+00 1.000e+00 1.000e+00]  node-dist=0.662
+   rho=   0.05484  index=1  size= 192  hits= 73  |Z| sorted=[0.170 0.774 0.774 1.000]  node-dist=0.697
+   rho=   0.03547  index=0  size=  24  hits= 20  |Z| sorted=[5.679e-12 7.622e-12 1.000e+00 1.000e+00]  node-dist=0.859
+   Morse sum = 24   (critical orbits: 9, converged 239/309)
+
+psi=0.800 k=8 M=71  sigma=1.0e-03  euler=22.98  sampled rho range [0.0126, 18.5965]  (74s)
+   rho=  18.96408  index=4  size=  96  hits=  9  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.161
+   rho=  18.94633  index=4  size= 128  hits=  6  |Z| sorted=[0.954 0.954 0.954 1.000]  node-dist=0.161
+   rho=  18.94435  index=3  size= 384  hits=  6  |Z| sorted=[0.952 0.961 0.961 1.000]  node-dist=0.161
+   rho=  18.90537  index=2  size= 192  hits=  2  |Z| sorted=[0.966 0.966 1.000 1.000]  node-dist=0.161
+   rho=   0.31650  index=3  size=  96  hits= 16  |Z| sorted=[0.693 0.693 1.000 1.000]  node-dist=0.524
+   rho=   0.04765  index=2  size= 128  hits= 18  |Z| sorted=[0.605 0.605 0.605 1.000]  node-dist=0.628
+   rho=   0.03076  index=2  size= 128  hits= 25  |Z| sorted=[1.163e-07 1.000e+00 1.000e+00 1.000e+00]  node-dist=0.662
+   rho=   0.02843  index=3  size= 768  hits= 10  |Z| sorted=[0.279 0.365 0.914 1.000]  node-dist=0.654
+   rho=   0.02766  index=2  size= 384  hits=  7  |Z| sorted=[0.326 0.377 0.894 1.000]  node-dist=0.663
+   rho=   0.02690  index=3  size= 384  hits=  3  |Z| sorted=[0.280 0.280 0.936 1.000]  node-dist=0.703
+   rho=   0.02636  index=2  size= 384  hits=  2  |Z| sorted=[0.293 0.293 0.930 1.000]  node-dist=0.659
+   rho=   0.02578  index=3  size= 768  hits=  7  |Z| sorted=[0.205 0.433 0.930 1.000]  node-dist=0.663
+   rho=   0.02529  index=2  size= 768  hits=  2  |Z| sorted=[0.249 0.364 0.933 1.000]  node-dist=0.659
+   rho=   0.02487  index=2  size= 768  hits=  6  |Z| sorted=[0.210 0.493 0.904 1.000]  node-dist=0.679
+   rho=   0.02388  index=1  size= 768  hits=  8  |Z| sorted=[0.248 0.420 0.915 1.000]  node-dist=0.662
+   rho=   0.02383  index=4  size= 192  hits=  1  |Z| sorted=[0.252 0.252 1.000 1.000]  node-dist=0.704
+   rho=   0.02383  index=3  size= 384  hits=  3  |Z| sorted=[0.259 0.259 1.000 1.000]  node-dist=0.689
+   rho=   0.02370  index=2  size= 384  hits=  4  |Z| sorted=[0.264 0.318 1.000 1.000]  node-dist=0.683
+   rho=   0.02369  index=1  size= 384  hits=  7  |Z| sorted=[0.079 0.648 1.000 1.000]  node-dist=0.678
+   rho=   0.02361  index=1  size= 192  hits=  3  |Z| sorted=[0.326 0.326 1.000 1.000]  node-dist=0.664
+   rho=   0.02359  index=0  size= 384  hits=  1  |Z| sorted=[0.086 0.703 1.000 1.000]  node-dist=0.668
+   rho=   0.02346  index=1  size= 384  hits= 39  |Z| sorted=[0.119 0.657 0.878 1.000]  node-dist=0.689
+   rho=   0.02316  index=2  size= 384  hits=  3  |Z| sorted=[0.258 0.258 0.973 1.000]  node-dist=0.705
+   rho=   0.02311  index=1  size= 192  hits=  8  |Z| sorted=[0.191 0.756 0.756 1.000]  node-dist=0.699
+   rho=   0.02309  index=1  size= 768  hits=  3  |Z| sorted=[0.247 0.306 0.970 1.000]  node-dist=0.686
+   rho=   0.02288  index=0  size= 384  hits=  4  |Z| sorted=[0.185 0.705 0.804 1.000]  node-dist=0.702
+   rho=   0.01979  index=2  size= 384  hits=  3  |Z| sorted=[0.015 0.276 0.995 1.000]  node-dist=0.755
+   rho=   0.01917  index=2  size= 384  hits=  4  |Z| sorted=[0.073 0.276 1.000 1.000]  node-dist=0.703
+   rho=   0.01907  index=1  size= 384  hits=  2  |Z| sorted=[0.072 0.323 1.000 1.000]  node-dist=0.685
+   rho=   0.01907  index=1  size= 768  hits=  5  |Z| sorted=[0.076 0.262 0.995 1.000]  node-dist=0.711
+   rho=   0.01871  index=0  size= 384  hits=  6  |Z| sorted=[0.400 0.400 0.876 1.000]  node-dist=0.658
+   rho=   0.01794  index=0  size= 384  hits=  2  |Z| sorted=[0.039 0.440 0.996 1.000]  node-dist=0.693
+   rho=   0.01222  index=0  size=  24  hits= 21  |Z| sorted=[4.890e-12 8.426e-12 1.000e+00 1.000e+00]  node-dist=0.859
+   Morse sum = -360   (critical orbits: 33, converged 246/309)
+
+psi=0.900 k=8 M=71  sigma=4.0e-03  euler=22.28  sampled rho range [0.0028, 36.9105]  (81s)
+   rho=  46.91453  index=4  size=  96  hits=  1  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.113
+   rho=  46.72768  index=4  size= 128  hits=  1  |Z| sorted=[0.977 0.977 0.977 1.000]  node-dist=0.113
+   rho=  46.72703  index=3  size= 384  hits=  1  |Z| sorted=[0.976 0.979 0.979 1.000]  node-dist=0.113
+   rho=  46.65013  index=2  size= 192  hits=  1  |Z| sorted=[0.983 0.983 1.000 1.000]  node-dist=0.113
+   rho=   0.12358  index=3  size=  96  hits=  6  |Z| sorted=[0.667 0.667 1.000 1.000]  node-dist=0.524
+   rho=   0.09918  index=4  size= 384  hits=  2  |Z| sorted=[0.183 0.381 0.929 1.000]  node-dist=0.722
+   rho=   0.07225  index=3  size= 384  hits=  3  |Z| sorted=[0.287 0.287 0.925 1.000]  node-dist=0.704
+   rho=   0.06682  index=4  size= 384  hits=  1  |Z| sorted=[0.273 0.991 1.000 1.000]  node-dist=0.575
+   rho=   0.06144  index=4  size= 384  hits=  1  |Z| sorted=[0.057 0.393 1.000 1.000]  node-dist=0.730
+   rho=   0.05520  index=3  size= 384  hits=  1  |Z| sorted=[0.316 0.763 0.870 1.000]  node-dist=0.569
+   rho=   0.04993  index=4  size= 768  hits=  1  |Z| sorted=[0.254 0.463 0.960 1.000]  node-dist=0.571
+   rho=   0.04911  index=3  size= 768  hits=  1  |Z| sorted=[0.165 0.286 0.970 1.000]  node-dist=0.664
+   rho=   0.04577  index=3  size= 768  hits=  3  |Z| sorted=[0.396 0.792 0.863 1.000]  node-dist=0.548
+   rho=   0.04573  index=2  size= 768  hits=  2  |Z| sorted=[0.397 0.810 0.888 1.000]  node-dist=0.549
+   rho=   0.04567  index=3  size= 768  hits=  9  |Z| sorted=[0.317 0.734 0.819 1.000]  node-dist=0.506
+   rho=   0.04249  index=2  size= 768  hits= 15  |Z| sorted=[0.380 0.757 0.777 1.000]  node-dist=0.520
+   rho=   0.04242  index=2  size= 768  hits=  2  |Z| sorted=[0.129 0.337 0.961 1.000]  node-dist=0.708
+   rho=   0.04131  index=3  size= 768  hits=  1  |Z| sorted=[0.226 0.430 0.932 1.000]  node-dist=0.625
+   rho=   0.03997  index=3  size= 384  hits=  1  |Z| sorted=[0.194 0.194 1.000 1.000]  node-dist=0.713
+   rho=   0.03955  index=4  size= 384  hits=  1  |Z| sorted=[0.305 0.736 0.736 1.000]  node-dist=0.556
+   rho=   0.03891  index=4  size= 768  hits=  1  |Z| sorted=[0.340 0.544 0.836 1.000]  node-dist=0.545
+   rho=   0.03801  index=3  size= 768  hits=  2  |Z| sorted=[0.304 0.627 0.901 1.000]  node-dist=0.560
+   rho=   0.03726  index=3  size= 768  hits=  1  |Z| sorted=[0.426 0.519 0.791 1.000]  node-dist=0.533
+   rho=   0.03711  index=3  size= 768  hits=  4  |Z| sorted=[0.233 0.611 0.905 1.000]  node-dist=0.545
+   rho=   0.03692  index=2  size= 768  hits=  1  |Z| sorted=[0.245 0.385 0.929 1.000]  node-dist=0.623
+   rho=   0.03685  index=3  size= 384  hits= 12  |Z| sorted=[0.394 0.394 0.916 1.000]  node-dist=0.506
+   rho=   0.03657  index=3  size= 768  hits=  2  |Z| sorted=[0.409 0.453 0.837 1.000]  node-dist=0.541
+   rho=   0.03532  index=2  size= 384  hits=  1  |Z| sorted=[0.014 0.340 0.992 1.000]  node-dist=0.734
+   rho=   0.03450  index=2  size= 384  hits=  3  |Z| sorted=[0.072 0.239 1.000 1.000]  node-dist=0.718
+   rho=   0.03389  index=2  size= 768  hits=  5  |Z| sorted=[0.254 0.653 0.933 1.000]  node-dist=0.498
+   rho=   0.03358  index=3  size= 768  hits=  2  |Z| sorted=[0.275 0.617 0.863 1.000]  node-dist=0.547
+   rho=   0.03350  index=2  size= 768  hits=  1  |Z| sorted=[0.306 0.432 0.937 1.000]  node-dist=0.545
+   rho=   0.03342  index=2  size= 768  hits=  1  |Z| sorted=[0.262 0.594 0.882 1.000]  node-dist=0.549
+   rho=   0.03171  index=2  size= 768  hits=  3  |Z| sorted=[0.297 0.686 0.821 1.000]  node-dist=0.539
+   rho=   0.03067  index=3  size= 768  hits=  1  |Z| sorted=[0.315 0.585 0.879 1.000]  node-dist=0.582
+   rho=   0.03015  index=2  size= 768  hits=  2  |Z| sorted=[0.325 0.667 0.849 1.000]  node-dist=0.495
+   rho=   0.02996  index=2  size= 768  hits=  4  |Z| sorted=[0.337 0.551 0.917 1.000]  node-dist=0.501
+   rho=   0.02955  index=1  size= 768  hits=  1  |Z| sorted=[0.322 0.717 0.819 1.000]  node-dist=0.492
+   rho=   0.02949  index=2  size= 768  hits=  1  |Z| sorted=[0.307 0.571 0.926 1.000]  node-dist=0.571
+   rho=   0.02510  index=2  size= 768  hits=  3  |Z| sorted=[0.350 0.568 0.827 1.000]  node-dist=0.555
+   rho=   0.02479  index=2  size= 768  hits=  5  |Z| sorted=[0.359 0.621 0.800 1.000]  node-dist=0.525
+   rho=   0.02448  index=1  size= 768  hits=  2  |Z| sorted=[0.286 0.611 0.951 1.000]  node-dist=0.489
+   rho=   0.02424  index=1  size= 768  hits=  3  |Z| sorted=[0.387 0.577 0.810 1.000]  node-dist=0.512
+   rho=   0.02398  index=2  size= 768  hits=  2  |Z| sorted=[0.268 0.577 0.894 1.000]  node-dist=0.548
+   rho=   0.02389  index=2  size= 768  hits=  4  |Z| sorted=[0.419 0.611 0.801 1.000]  node-dist=0.543
+   rho=   0.02367  index=1  size= 768  hits=  3  |Z| sorted=[0.312 0.592 0.867 1.000]  node-dist=0.529
+   rho=   0.02288  index=2  size= 384  hits=  2  |Z| sorted=[0.440 0.440 1.000 1.000]  node-dist=0.519
+   rho=   0.02278  index=1  size= 768  hits=  1  |Z| sorted=[0.309 0.566 0.866 1.000]  node-dist=0.562
+   rho=   0.02243  index=2  size= 384  hits=  2  |Z| sorted=[0.350 0.418 0.865 1.000]  node-dist=0.633
+   rho=   0.02211  index=2  size= 768  hits=  1  |Z| sorted=[0.429 0.437 0.894 1.000]  node-dist=0.537
+   rho=   0.02178  index=3  size= 384  hits=  2  |Z| sorted=[0.557 0.557 0.660 1.000]  node-dist=0.613
+   rho=   0.02176  index=1  size= 768  hits=  2  |Z| sorted=[0.438 0.440 0.921 1.000]  node-dist=0.522
+   rho=   0.02141  index=2  size= 384  hits=  3  |Z| sorted=[0.564 0.564 0.658 1.000]  node-dist=0.601
+   rho=   0.02063  index=1  size= 768  hits=  1  |Z| sorted=[0.359 0.679 0.867 1.000]  node-dist=0.507
+   rho=   0.02028  index=2  size= 128  hits=  3  |Z| sorted=[0.591 0.591 0.591 1.000]  node-dist=0.629
+   rho=   0.01987  index=2  size= 768  hits=  1  |Z| sorted=[0.222 0.429 0.942 1.000]  node-dist=0.620
+   rho=   0.01896  index=2  size= 384  hits=  1  |Z| sorted=[0.239 0.438 1.000 1.000]  node-dist=0.661
+   rho=   0.01859  index=2  size= 768  hits=  3  |Z| sorted=[0.145 0.570 0.957 1.000]  node-dist=0.626
+   rho=   0.01854  index=1  size= 768  hits=  1  |Z| sorted=[0.394 0.491 0.851 1.000]  node-dist=0.531
+   rho=   0.01849  index=2  size= 384  hits=  2  |Z| sorted=[0.226 0.226 0.970 1.000]  node-dist=0.725
+   rho=   0.01835  index=4  size= 128  hits=  1  |Z| sorted=[3.929e-07 1.000e+00 1.000e+00 1.000e+00]  node-dist=0.662
+   rho=   0.01823  index=3  size= 384  hits=  4  |Z| sorted=[0.026 0.973 1.000 1.000]  node-dist=0.638
+   rho=   0.01662  index=0  size= 768  hits=  3  |Z| sorted=[0.388 0.487 0.903 1.000]  node-dist=0.494
+   rho=   0.01621  index=3  size= 192  hits=  2  |Z| sorted=[0.243 0.723 0.723 1.000]  node-dist=0.675
+   rho=   0.01529  index=2  size= 768  hits=  5  |Z| sorted=[0.187 0.597 0.867 1.000]  node-dist=0.648
+   rho=   0.01482  index=2  size= 768  hits=  1  |Z| sorted=[0.069 0.575 0.972 1.000]  node-dist=0.624
+   rho=   0.01481  index=1  size= 768  hits=  1  |Z| sorted=[0.246 0.280 0.967 1.000]  node-dist=0.668
+   rho=   0.01468  index=1  size= 384  hits=  3  |Z| sorted=[0.444 0.444 0.909 1.000]  node-dist=0.607
+   rho=   0.01442  index=1  size= 768  hits=  1  |Z| sorted=[0.241 0.306 0.962 1.000]  node-dist=0.651
+   rho=   0.01420  index=1  size= 768  hits=  1  |Z| sorted=[0.214 0.367 0.947 1.000]  node-dist=0.626
+   rho=   0.01402  index=1  size= 192  hits=  5  |Z| sorted=[0.331 0.331 1.000 1.000]  node-dist=0.660
+   rho=   0.01349  index=2  size= 384  hits=  9  |Z| sorted=[0.098 0.983 0.983 1.000]  node-dist=0.626
+   rho=   0.01300  index=2  size= 384  hits=  1  |Z| sorted=[0.343 0.685 0.685 1.000]  node-dist=0.609
+   rho=   0.01203  index=1  size= 384  hits=  1  |Z| sorted=[0.402 0.664 0.664 1.000]  node-dist=0.617
+   rho=   0.01145  index=2  size= 768  hits=  1  |Z| sorted=[0.051 0.594 0.998 1.000]  node-dist=0.653
+   rho=   0.01142  index=1  size= 384  hits=  1  |Z| sorted=[0.047 0.588 0.995 1.000]  node-dist=0.658
+   rho=   0.01121  index=1  size= 192  hits=  5  |Z| sorted=[0.488 0.488 1.000 1.000]  node-dist=0.587
+   rho=   0.01074  index=4  size=  24  hits=  1  |Z| sorted=[8.297e-14 4.429e-13 1.000e+00 1.000e+00]  node-dist=0.859
+   rho=   0.01067  index=1  size= 768  hits=  1  |Z| sorted=[0.098 0.609 0.967 1.000]  node-dist=0.646
+   rho=   0.01015  index=0  size= 384  hits=  1  |Z| sorted=[0.488 0.488 0.933 1.000]  node-dist=0.584
+   rho=   0.00797  index=2  size= 384  hits=  1  |Z| sorted=[0.015 0.767 1.000 1.000]  node-dist=0.651
+   rho=   0.00791  index=1  size= 384  hits=  1  |Z| sorted=[0.009 0.760 1.000 1.000]  node-dist=0.634
+   rho=   0.00735  index=1  size= 768  hits=  3  |Z| sorted=[0.243 0.468 0.897 1.000]  node-dist=0.630
+   rho=   0.00652  index=1  size= 384  hits=  4  |Z| sorted=[0.223 0.754 0.754 1.000]  node-dist=0.607
+   rho=   0.00651  index=3  size= 384  hits=  1  |Z| sorted=[0.006 0.083 1.000 1.000]  node-dist=0.824
+   rho=   0.00636  index=1  size= 768  hits=  6  |Z| sorted=[0.406 0.434 0.831 1.000]  node-dist=0.631
+   rho=   0.00626  index=1  size= 768  hits=  4  |Z| sorted=[0.009 0.729 0.931 1.000]  node-dist=0.643
+   rho=   0.00622  index=1  size= 768  hits=  6  |Z| sorted=[0.377 0.588 0.751 1.000]  node-dist=0.626
+   rho=   0.00569  index=1  size= 768  hits=  3  |Z| sorted=[0.113 0.753 0.940 1.000]  node-dist=0.620
+   rho=   0.00560  index=2  size= 384  hits=  1  |Z| sorted=[0.133 0.707 0.828 1.000]  node-dist=0.688
+   rho=   0.00550  index=0  size= 768  hits=  1  |Z| sorted=[0.360 0.446 0.847 1.000]  node-dist=0.633
+   rho=   0.00541  index=2  size= 192  hits=  1  |Z| sorted=[0.066 0.066 1.000 1.000]  node-dist=0.816
+   rho=   0.00533  index=1  size= 768  hits=  1  |Z| sorted=[0.140 0.706 0.830 1.000]  node-dist=0.658
+   rho=   0.00470  index=1  size= 768  hits=  3  |Z| sorted=[0.179 0.731 0.847 1.000]  node-dist=0.621
+   rho=   0.00465  index=0  size= 768  hits=  8  |Z| sorted=[0.067 0.751 0.999 1.000]  node-dist=0.637
+   rho=   0.00445  index=1  size= 384  hits=  1  |Z| sorted=[0.255 0.646 0.779 1.000]  node-dist=0.671
+   rho=   0.00393  index=1  size= 384  hits=  5  |Z| sorted=[0.440 0.440 0.823 1.000]  node-dist=0.641
+   rho=   0.00380  index=0  size= 384  hits=  4  |Z| sorted=[0.458 0.458 0.799 1.000]  node-dist=0.640
+   rho=   0.00359  index=0  size= 192  hits=  2  |Z| sorted=[0.011 0.835 0.835 1.000]  node-dist=0.644
+   rho=   0.00339  index=0  size= 768  hits=  3  |Z| sorted=[0.233 0.677 0.789 1.000]  node-dist=0.631
+   rho=   0.00273  index=0  size= 384  hits=  4  |Z| sorted=[0.393 0.393 0.887 1.000]  node-dist=0.644
+   rho=   0.00258  index=0  size= 384  hits=  2  |Z| sorted=[0.137 0.769 1.000 1.000]  node-dist=0.640
+   rho=   0.00051  index=1  size= 384  hits=  2  |Z| sorted=[0.096 0.101 0.991 1.000]  node-dist=0.800
+   rho=   0.00050  index=0  size= 384  hits=  1  |Z| sorted=[0.098 0.098 0.991 1.000]  node-dist=0.796
+   Morse sum = 408   (critical orbits: 104, converged 265/333)

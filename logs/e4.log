@@ -1,0 +1,3 @@
+psi=0.8: eps_s=0.01660  core amplitude estimate a = 2.387 * k
+psi=0.8 k=10 n_w=3 eps_s=0.01660 a=[ 11.9849 -80.0279 275.9185]  sigma=7.2e-04  core |dlog eta| rms 1.7e-03 max 6.2e-03  S3 rho [35.156, 35.432]  peak 35.434  predicted 35.091  |Ric|/|Rm| on S3 9.4e-03  (238s)
+psi=0.8 k=12 n_w=3 eps_s=0.01660 a=[  13.6106 -118.2379  519.8599]  sigma=2.8e-04  core |dlog eta| rms 6.7e-04 max 2.5e-03  S3 rho [35.116, 35.361]  peak 35.363  predicted 35.091  |Ric|/|Rm| on S3 7.4e-03  (831s)

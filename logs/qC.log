@@ -1,0 +1,5 @@
+psi=0.80 k=12 M=290 sigma=3.0e-04 c2.H=46.84  sampled max 22.322  S3 range [36.922, 36.996]  refined peak 37.070  predicted 35.091  (600s)
+psi=0.60 k=12 M=290 sigma=4.3e-05 c2.H=48.95  sampled max 11.107  S3 range [12.625, 12.831]  refined peak 12.866  predicted 12.548  (587s)
+psi=0.70 k=12 M=290 sigma=1.1e-04 c2.H=47.85  sampled max 15.132  S3 range [19.647, 19.823]  refined peak 19.886  predicted 19.420  (594s)
+psi=0.40 k=12 M=290 sigma=1.7e-05 c2.H=49.62  sampled max 6.700  S3 range [6.373, 6.964]  refined peak 6.971  predicted 6.534  (560s)
+psi=0.90 k=12 M=290 sigma=1.0e-03 c2.H=46.66  sampled max 32.191  S3 range [112.047, 115.246]  refined peak 115.343  predicted 92.810  (727s)
