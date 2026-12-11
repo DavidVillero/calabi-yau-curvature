@@ -1,0 +1,35 @@
+Verified SHA-256 of all 53 original run files and repository source against ffcd2e6.
+psi0.9_k12_default: 43 accepted; damping limit; ρ=93.6555231, 79.18s, 2.218 GiB.
+psi0.9_k16_eps0.7: 379 accepted; 20-accepted-step relative loss threshold; ρ=92.4357189, 640.59s, 6.405 GiB.
+  Step 120 matched the archived loss at its printed precision (9.799522610e-08).
+psi0.9_k16_default: 529 accepted; 20-accepted-step relative loss threshold; ρ=93.0601157, 843.32s, 6.121 GiB.
+  Step 120 matched the archived loss at its printed precision (1.057796559e-07).
+psi0.9_k16_eps1.4: 174 accepted; 20-accepted-step relative loss threshold; ρ=94.0010895, 338.88s, 6.506 GiB.
+  Step 120 matched the archived loss at its printed precision (3.007182610e-07).
+psi0.8_k16_default: 600 accepted; iteration cap; ρ=35.2797686, 977.09s, 6.316 GiB.
+  Step 120 matched the archived loss at its printed precision (2.401350073e-08).
+psi0.95_k16_default: 132 accepted; 20-accepted-step relative loss threshold; ρ=239.9120581, 277.80s, 6.045 GiB.
+  Step 120 matched the archived loss at its printed precision (3.327338032e-07).
+psi0.9_k14_eps0.5: 102 accepted; 20-accepted-step relative loss threshold; ρ=91.4467281, 127.53s, 3.856 GiB.
+psi0.9_k14_eps0.7: 140 accepted; 20-accepted-step relative loss threshold; ρ=92.0714222, 152.47s, 4.195 GiB.
+psi0.9_k14_eps0.85: 241 accepted; 20-accepted-step relative loss threshold; ρ=92.6556436, 210.80s, 3.932 GiB.
+psi0.9_k14_default: 267 accepted; 20-accepted-step relative loss threshold; ρ=93.2922819, 224.60s, 3.886 GiB.
+  Step 120 matched the archived loss at its printed precision (3.324860584e-07).
+psi0.9_k14_eps1.2: 184 accepted; 20-accepted-step relative loss threshold; ρ=94.1436555, 182.91s, 3.872 GiB.
+psi0.9_k14_eps1.4: 132 accepted; 20-accepted-step relative loss threshold; ρ=94.8785816, 146.68s, 3.912 GiB.
+psi0.9_k16_eps0.5: 358 accepted; 20-accepted-step relative loss threshold; ρ=92.1138623, 642.64s, 6.442 GiB.
+psi0.9_k16_eps0.85: 481 accepted; damping limit; ρ=92.7435234, 776.87s, 6.353 GiB.
+psi0.9_k16_eps1.2: 226 accepted; 20-accepted-step relative loss threshold; ρ=93.4909949, 413.25s, 6.512 GiB.
+psi0.8_k16_eps0.7: 600 accepted; iteration cap; ρ=35.2330237, 965.04s, 6.129 GiB.
+psi0.8_k16_eps1.4: 600 accepted; iteration cap; ρ=35.3798735, 953.23s, 6.239 GiB.
+psi0.95_k16_eps0.7: 239 accepted; damping limit; ρ=236.2695726, 447.55s, 6.640 GiB.
+psi0.95_k16_eps1.4: 131 accepted; damping limit; ρ=247.8337163, 290.43s, 6.443 GiB.
+psi0.9_k18_default: 184 accepted; 20-accepted-step relative loss threshold; ρ=92.8359933, 2102.67s, 8.005 GiB.
+psi0.6_k10_k3: 7 accepted; LM damping limit; ρ=7.9591443, 41.52s, 0.653 GiB.
+psi0.8_k10_k3: 7 accepted; LM damping limit; ρ=18.3450649, 42.30s, 0.653 GiB.
+psi0.6_k12_k3: 8 accepted; LM damping limit; ρ=7.9537153, 69.69s, 1.286 GiB.
+psi0.8_k12_k3: 11 accepted; LM damping limit; ρ=18.1526143, 71.98s, 1.281 GiB.
+psi0.6_k14_k3: 10 accepted; LM damping limit; ρ=7.9527381, 114.25s, 2.288 GiB.
+psi0.8_k14_k3: 10 accepted; LM damping limit; ρ=18.1003471, 118.44s, 2.266 GiB.
+Verified 26 measured fits, CSV rows, report rows and resource measurements.
+Final suite audit passed with 0 documented skips.

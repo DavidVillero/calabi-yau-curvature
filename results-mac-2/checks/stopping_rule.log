@@ -1,0 +1,12 @@
+Stopping window checks passed. 21 loss values represent 20 accepted steps. Denominator is the starting loss.
+[     1.3 s] Training features: 225 points, 17 coefficients
+[     1.3 s] Training features ready; computing enrichment derivatives
+[     2.5 s] Computing weighted feature SVD
+[     2.5 s] SVD kept 14 of 17 directions; starting optimizer
+[     2.5 s] Accepted iteration 1, training loss 1.926106448e-03
+[     2.5 s] Fit complete after 4 accepted iterations, training loss 1.431421198e-05; stop reason: iteration cap; validating and refining peak
+[     2.5 s] Computing weighted feature SVD
+[     2.5 s] SVD kept 14 of 17 directions; starting optimizer
+[     2.5 s] Accepted iteration 1, training loss 1.926106447963e-03, last20rel=None
+[     2.5 s] Fit complete after 4 accepted iterations; training loss 1.431421197855e-05; last20rel=None; stop reason: iteration cap; validating and refining peak
+Verified the first 4 accepted steps on a 225-point degree-6 quintic fit: final coefficients, enrichment coefficients and loss bit-for-bit identical to the original bounded fitter; recorded stop reason and loss history verified.

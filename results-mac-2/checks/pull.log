@@ -1,0 +1,108 @@
+Updating cebd02b..ffcd2e6
+Fast-forward
+ README.md                                          |  37 +--
+ assets/curvature-chart.png                         | Bin 127759 -> 127774 bytes
+ assets/quintic-gap-by-degree.png                   | Bin 0 -> 121693 bytes
+ assets/quintic-table.png                           | Bin 114500 -> 128254 bytes
+ results-mac/REPORT.md                              |  82 +++++++
+ results-mac/bounded_fit.py                         | 194 ++++++++++++++++
+ results-mac/checks/bounded_fit_validation.log      |  21 ++
+ results-mac/checks/check_native_bounded_fit.py     |  68 ++++++
+ results-mac/checks/check_native_jacobian.py        |  73 ++++++
+ results-mac/checks/environment.log                 |  81 +++++++
+ results-mac/checks/hardware.log                    |  12 +
+ results-mac/checks/install.log                     |  33 +++
+ results-mac/checks/native_bounded_fit.log          |  32 +++
+ .../checks/native_bounded_fit_candidate.log        |  30 +++
+ results-mac/checks/native_features.log             |   8 +
+ results-mac/checks/native_jacobian.log             |   5 +
+ results-mac/checks/native_jacobian_candidate.c     |  76 +++++++
+ results-mac/checks/output_audit.log                |  12 +
+ results-mac/checks/series.log                      |  21 ++
+ results-mac/checks/test_enrich.log                 |  25 ++
+ results-mac/checks/test_geometry.log               |   5 +
+ results-mac/checks/verify_periods.log              |   4 +
+ results-mac/checks/versions.txt                    |   7 +
+ results-mac/kernel_settings.json                   |   8 +
+ results-mac/logs/psi0.8_k14_default.log            |  44 ++++
+ results-mac/logs/psi0.8_k16_default.log            |  45 ++++
+ results-mac/logs/psi0.95_k14_default.log           |  44 ++++
+ results-mac/logs/psi0.95_k16_default.log           |  45 ++++
+ results-mac/logs/psi0.9_k12_default.log            |  22 ++
+ results-mac/logs/psi0.9_k14_default.log            |  45 ++++
+ results-mac/logs/psi0.9_k16_default.log            |  45 ++++
+ results-mac/logs/psi0.9_k16_eps0.7.log             |  45 ++++
+ results-mac/logs/psi0.9_k16_eps1.4.log             |  45 ++++
+ results-mac/logs/psi0.9_k16_wnear0.15.log          |  45 ++++
+ results-mac/logs/psi0.9_k16_wnear0.6.log           |  45 ++++
+ results-mac/native_features.c                      |  48 ++++
+ results-mac/native_features.py                     |  53 +++++
+ results-mac/native_jacobian.c                      |  78 +++++++
+ results-mac/native_jacobian.py                     |  68 ++++++
+ results-mac/pickles/psi0.8_k14_default.pkl         | Bin 0 -> 5820 bytes
+ results-mac/pickles/psi0.8_k16_default.pkl         | Bin 0 -> 11932 bytes
+ results-mac/pickles/psi0.95_k14_default.pkl        | Bin 0 -> 5820 bytes
+ results-mac/pickles/psi0.95_k16_default.pkl        | Bin 0 -> 11932 bytes
+ results-mac/pickles/psi0.9_k12_default.pkl         | Bin 0 -> 2860 bytes
+ results-mac/pickles/psi0.9_k14_default.pkl         | Bin 0 -> 5820 bytes
+ results-mac/pickles/psi0.9_k16_default.pkl         | Bin 0 -> 11932 bytes
+ results-mac/pickles/psi0.9_k16_eps0.7.pkl          | Bin 0 -> 11932 bytes
+ results-mac/pickles/psi0.9_k16_eps1.4.pkl          | Bin 0 -> 11932 bytes
+ results-mac/pickles/psi0.9_k16_wnear0.15.pkl       | Bin 0 -> 11932 bytes
+ results-mac/pickles/psi0.9_k16_wnear0.6.pkl        | Bin 0 -> 11932 bytes
+ results-mac/report_runs.py                         | 251 +++++++++++++++++++++
+ results-mac/results.csv                            |  12 +
+ results-mac/run_series.py                          | 143 ++++++++++++
+ results-mac/state.json                             | 156 +++++++++++++
+ 54 files changed, 2100 insertions(+), 13 deletions(-)
+ create mode 100644 assets/quintic-gap-by-degree.png
+ create mode 100644 results-mac/REPORT.md
+ create mode 100644 results-mac/bounded_fit.py
+ create mode 100644 results-mac/checks/bounded_fit_validation.log
+ create mode 100644 results-mac/checks/check_native_bounded_fit.py
+ create mode 100644 results-mac/checks/check_native_jacobian.py
+ create mode 100644 results-mac/checks/environment.log
+ create mode 100644 results-mac/checks/hardware.log
+ create mode 100644 results-mac/checks/install.log
+ create mode 100644 results-mac/checks/native_bounded_fit.log
+ create mode 100644 results-mac/checks/native_bounded_fit_candidate.log
+ create mode 100644 results-mac/checks/native_features.log
+ create mode 100644 results-mac/checks/native_jacobian.log
+ create mode 100644 results-mac/checks/native_jacobian_candidate.c
+ create mode 100644 results-mac/checks/output_audit.log
+ create mode 100644 results-mac/checks/series.log
+ create mode 100644 results-mac/checks/test_enrich.log
+ create mode 100644 results-mac/checks/test_geometry.log
+ create mode 100644 results-mac/checks/verify_periods.log
+ create mode 100644 results-mac/checks/versions.txt
+ create mode 100644 results-mac/kernel_settings.json
+ create mode 100644 results-mac/logs/psi0.8_k14_default.log
+ create mode 100644 results-mac/logs/psi0.8_k16_default.log
+ create mode 100644 results-mac/logs/psi0.95_k14_default.log
+ create mode 100644 results-mac/logs/psi0.95_k16_default.log
+ create mode 100644 results-mac/logs/psi0.9_k12_default.log
+ create mode 100644 results-mac/logs/psi0.9_k14_default.log
+ create mode 100644 results-mac/logs/psi0.9_k16_default.log
+ create mode 100644 results-mac/logs/psi0.9_k16_eps0.7.log
+ create mode 100644 results-mac/logs/psi0.9_k16_eps1.4.log
+ create mode 100644 results-mac/logs/psi0.9_k16_wnear0.15.log
+ create mode 100644 results-mac/logs/psi0.9_k16_wnear0.6.log
+ create mode 100644 results-mac/native_features.c
+ create mode 100644 results-mac/native_features.py
+ create mode 100644 results-mac/native_jacobian.c
+ create mode 100644 results-mac/native_jacobian.py
+ create mode 100644 results-mac/pickles/psi0.8_k14_default.pkl
+ create mode 100644 results-mac/pickles/psi0.8_k16_default.pkl
+ create mode 100644 results-mac/pickles/psi0.95_k14_default.pkl
+ create mode 100644 results-mac/pickles/psi0.95_k16_default.pkl
+ create mode 100644 results-mac/pickles/psi0.9_k12_default.pkl
+ create mode 100644 results-mac/pickles/psi0.9_k14_default.pkl
+ create mode 100644 results-mac/pickles/psi0.9_k16_default.pkl
+ create mode 100644 results-mac/pickles/psi0.9_k16_eps0.7.pkl
+ create mode 100644 results-mac/pickles/psi0.9_k16_eps1.4.pkl
+ create mode 100644 results-mac/pickles/psi0.9_k16_wnear0.15.pkl
+ create mode 100644 results-mac/pickles/psi0.9_k16_wnear0.6.pkl
+ create mode 100644 results-mac/report_runs.py
+ create mode 100644 results-mac/results.csv
+ create mode 100644 results-mac/run_series.py
+ create mode 100644 results-mac/state.json

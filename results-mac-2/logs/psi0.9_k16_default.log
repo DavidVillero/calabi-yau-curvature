@@ -1,0 +1,84 @@
+Priority 1
+Setup default
+Projection psi0.9_k16_default — 22.0 min (5 × 264.07 s for the first-run default at this ψ and degree).
+[     0.2 s] Native bounded fitter; seed=5, n_w=3, MORSE=1, PDEC=8, WNEAR=0.3, A0=1, eps_factor=1.0, cap=600, window=20, relative tolerance=1e-4
+psi=0.9: eps_s=0.00815  core amplitude estimate a = 2.755 * k
+[     7.6 s] Training features: 22500 points, 1424 coefficients
+[    26.3 s] Training features ready; computing enrichment derivatives
+[    34.6 s] Computing weighted feature SVD
+[    39.8 s] SVD kept 588 of 1424 directions; starting optimizer
+[    42.7 s] Accepted iteration 1, training loss 2.298172895377e-03, last20rel=None
+[    53.3 s] Accepted iteration 10, training loss 1.544992716860e-07, last20rel=None
+[    67.8 s] Accepted iteration 20, training loss 1.490237695030e-07, last20rel=0.9999990306613744
+[    82.4 s] Accepted iteration 30, training loss 1.391439240980e-07, last20rel=0.0993878315441925
+[    97.0 s] Accepted iteration 40, training loss 1.347254060468e-07, last20rel=0.09594686474459958
+[   111.4 s] Accepted iteration 50, training loss 1.287329714851e-07, last20rel=0.07482146763064704
+[   125.8 s] Accepted iteration 60, training loss 1.249323052814e-07, last20rel=0.07268933939585963
+[   139.2 s] Accepted iteration 70, training loss 1.209114592637e-07, last20rel=0.06075764531154167
+[   153.8 s] Accepted iteration 80, training loss 1.170424828446e-07, last20rel=0.06315278037198435
+[   168.2 s] Accepted iteration 90, training loss 1.142409943992e-07, last20rel=0.05516817764889983
+[   182.6 s] Accepted iteration 100, training loss 1.105327966911e-07, last20rel=0.055618148174350866
+[   196.9 s] Accepted iteration 110, training loss 1.084740392829e-07, last20rel=0.050480610280975856
+[   210.5 s] Accepted iteration 120, training loss 1.057796558860e-07, last20rel=0.04300208578243961
+[   225.1 s] Accepted iteration 130, training loss 1.039563556892e-07, last20rel=0.041647601799472224
+[   239.6 s] Accepted iteration 140, training loss 1.021107677990e-07, last20rel=0.03468425054207897
+[   253.9 s] Accepted iteration 150, training loss 1.008670412340e-07, last20rel=0.029717417802630156
+[   267.6 s] Accepted iteration 160, training loss 9.979854564477e-08, last20rel=0.02264425392185034
+[   282.1 s] Accepted iteration 170, training loss 9.902955246974e-08, last20rel=0.018216939267374645
+[   296.5 s] Accepted iteration 180, training loss 9.837402874186e-08, last20rel=0.01427392447158548
+[   310.8 s] Accepted iteration 190, training loss 9.796026271131e-08, last20rel=0.010797683436572452
+[   324.2 s] Accepted iteration 200, training loss 9.759912828658e-08, last20rel=0.007877083669307349
+[   339.0 s] Accepted iteration 210, training loss 9.731588041160e-08, last20rel=0.006577996851708093
+[   353.5 s] Accepted iteration 220, training loss 9.704328659721e-08, last20rel=0.0056951501424740165
+[   368.0 s] Accepted iteration 230, training loss 9.684611175786e-08, last20rel=0.004827255857465493
+[   381.4 s] Accepted iteration 240, training loss 9.665331114891e-08, last20rel=0.004018572144133506
+[   396.0 s] Accepted iteration 250, training loss 9.648326320346e-08, last20rel=0.003746650720578041
+[   410.4 s] Accepted iteration 260, training loss 9.630139057918e-08, last20rel=0.0036410606687999228
+[   424.7 s] Accepted iteration 270, training loss 9.615478172537e-08, last20rel=0.003404543619050187
+[   438.2 s] Accepted iteration 280, training loss 9.603265688701e-08, last20rel=0.002790548407974296
+[   452.7 s] Accepted iteration 290, training loss 9.587479016178e-08, last20rel=0.0029118839288870147
+[   467.2 s] Accepted iteration 300, training loss 9.575909353793e-08, last20rel=0.0028486491778554205
+[   481.5 s] Accepted iteration 310, training loss 9.560091488676e-08, last20rel=0.0028565932144736903
+[   495.0 s] Accepted iteration 320, training loss 9.550827448746e-08, last20rel=0.0026192713526845116
+[   509.4 s] Accepted iteration 330, training loss 9.530937537690e-08, last20rel=0.0030495472790702445
+[   524.0 s] Accepted iteration 340, training loss 9.520055137545e-08, last20rel=0.00322195237707642
+[   538.4 s] Accepted iteration 350, training loss 9.504005828174e-08, last20rel=0.002825714617143106
+[   552.7 s] Accepted iteration 360, training loss 9.492603284566e-08, last20rel=0.0028835813009348518
+[   566.2 s] Accepted iteration 370, training loss 9.477592194791e-08, last20rel=0.002779210562419201
+[   580.8 s] Accepted iteration 380, training loss 9.466336623458e-08, last20rel=0.0027670661378433165
+[   595.2 s] Accepted iteration 390, training loss 9.454678881554e-08, last20rel=0.0024176302130849855
+[   609.6 s] Accepted iteration 400, training loss 9.446245672918e-08, last20rel=0.0021223575009315624
+[   623.1 s] Accepted iteration 410, training loss 9.437504835174e-08, last20rel=0.0018164600400671904
+[   637.7 s] Accepted iteration 420, training loss 9.431755549847e-08, last20rel=0.0015339557717685456
+[   652.2 s] Accepted iteration 430, training loss 9.427787675606e-08, last20rel=0.0010296322743825561
+[   664.8 s] Accepted iteration 440, training loss 9.425747772742e-08, last20rel=0.0006369733686657377
+[   677.4 s] Accepted iteration 450, training loss 9.425158270681e-08, last20rel=0.00027889946356665364
+[   691.0 s] Accepted iteration 460, training loss 9.423114383062e-08, last20rel=0.0002793825745662473
+[   705.6 s] Accepted iteration 470, training loss 9.419622619434e-08, last20rel=0.0005873271395318404
+[   719.9 s] Accepted iteration 480, training loss 9.416173000820e-08, last20rel=0.0007366335544790784
+[   734.3 s] Accepted iteration 490, training loss 9.413185867106e-08, last20rel=0.0006833344166216615
+[   748.7 s] Accepted iteration 500, training loss 9.410222034434e-08, last20rel=0.00063199416425602
+[   763.2 s] Accepted iteration 510, training loss 9.409053788623e-08, last20rel=0.00043896705552360173
+[   776.8 s] Accepted iteration 520, training loss 9.408286010911e-08, last20rel=0.0002057362212606873
+[   787.4 s] Fit complete after 529 accepted iterations; training loss 9.408162171472e-08; last20rel=9.948269160774566e-05; stop reason: 20-accepted-step relative loss threshold; validating and refining peak
+psi=0.9 k=16 n_w=3 eps_s=0.00815 a=[  27.8013 -481.1376 1152.2202]  sigma=1.7e-04  core |dlog eta| rms 4.5e-04 max 1.8e-03  S3 rho [92.840, 93.056]  peak 93.060  predicted 92.810  |Ric|/|Rm| on S3 5.5e-03  (834s)
+real 843.32
+user 1570.33
+sys 19.21
+          6571982848  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1522999  page reclaims
+                 129  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1240  voluntary context switches
+             1310376  involuntary context switches
+      11561235755944  instructions retired
+       4339337229556  cycles elapsed
+          7697046104  peak memory footprint

@@ -1,0 +1,35 @@
+Priority: validation, degree-12 reproduction with the new stopping rule
+Projection: under 21 min using five times the 240.26 s first-run reproduction as a conservative 600-step estimate
+[     0.2 s] Native bounded fitter; seed=5, n_w=3, MORSE=1, PDEC=8, WNEAR=0.3, A0=1, eps_factor=1.0, cap=600, window=20, relative tolerance=1e-4
+psi=0.9: eps_s=0.00815  core amplitude estimate a = 2.755 * k
+[     7.6 s] Training features: 22500 points, 290 coefficients
+[    12.9 s] Training features ready; computing enrichment derivatives
+[    21.2 s] Computing weighted feature SVD
+[    21.5 s] SVD kept 169 of 290 directions; starting optimizer
+[    21.9 s] Accepted iteration 1, training loss 1.467083922710e-03, last20rel=None
+[    24.3 s] Accepted iteration 10, training loss 9.899808638406e-07, last20rel=None
+[    27.3 s] Accepted iteration 20, training loss 8.958218253278e-07, last20rel=0.9999941730456829
+[    30.0 s] Accepted iteration 30, training loss 7.428590509967e-07, last20rel=0.24962281784438137
+[    32.4 s] Accepted iteration 40, training loss 6.997059022669e-07, last20rel=0.21892291247667425
+[    36.5 s] Fit complete after 43 accepted iterations; training loss 6.997059022652e-07; last20rel=0.16903434690499713; stop reason: damping limit; validating and refining peak
+psi=0.9 k=12 n_w=3 eps_s=0.00815 a=[  23.1739 -131.7527  964.0099]  sigma=4.3e-04  core |dlog eta| rms 1.2e-03 max 3.7e-03  S3 rho [93.221, 93.649]  peak 93.656  predicted 92.810  |Ric|/|Rm| on S3 1.2e-02  (69s)
+real 79.18
+user 110.92
+sys 2.00
+          2381217792  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              475643  page reclaims
+                  42  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   2  voluntary context switches
+              146337  involuntary context switches
+       1173198049575  instructions retired
+        331907604718  cycles elapsed
+          2197457608  peak memory footprint

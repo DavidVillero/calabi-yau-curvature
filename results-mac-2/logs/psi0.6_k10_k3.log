@@ -1,0 +1,41 @@
+Priority 5
+Setup k3
+Projection psi0.6_k10_k3 — 15.2 min (six times the archived 152 s degree-10 scan at ψ = 0.6).
+[     0.0 s] No previous-psi continuation file; using the 300 validation starts
+[     0.0 s] K3 psi=0.6 k=10, seed=5, 3000 training and 3000 validation lines, 240 random plus 30 high/30 low starts and 0 previous orbits
+[     0.5 s] Starting training with 172 coefficients and rank 80
+[     0.6 s] Accepted 1, loss 8.7156410238e-03, relative 20-step change None
+[     1.5 s] Fit ended after 7 accepted iterations: LM damping limit, training loss 2.3711664775e-10
+
+psi=0.600 k=10 M=172  sigma=1.1e-05  euler=23.51  sampled rho range [0.0655, 7.9125]  (41s)
+   rho=   7.95914  index=4  size= 192  hits= 14  |Z| sorted=[0.939 0.939 1.000 1.000]  node-dist=0.233
+   rho=   7.93888  index=3  size= 384  hits= 14  |Z| sorted=[0.908 0.922 0.922 1.000]  node-dist=0.232
+   rho=   7.93635  index=2  size= 128  hits=  1  |Z| sorted=[0.907 0.907 0.907 1.000]  node-dist=0.232
+   rho=   7.90711  index=2  size=  96  hits=  4  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.232
+   rho=   1.04119  index=3  size=  96  hits=  9  |Z| sorted=[0.752 0.752 1.000 1.000]  node-dist=0.524
+   rho=   0.20369  index=2  size= 128  hits= 27  |Z| sorted=[0.637 0.637 0.637 1.000]  node-dist=0.626
+   rho=   0.10888  index=2  size= 128  hits= 81  |Z| sorted=[9.304e-08 1.000e+00 1.000e+00 1.000e+00]  node-dist=0.662
+   rho=   0.09384  index=1  size= 192  hits= 48  |Z| sorted=[0.151 0.789 0.789 1.000]  node-dist=0.689
+   rho=   0.06521  index=0  size=  24  hits=102  |Z| sorted=[2.940e-11 1.260e-10 1.000e+00 1.000e+00]  node-dist=0.859
+   Morse sum = 24   (critical orbits: 9, converged 300/300)
+[    41.2 s] K3 peak 7.959144263, prediction 7.914980601, global validation sigma 1.076013e-05, peak source critical orbit
+real 41.52
+user 42.30
+sys 0.39
+           701562880  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               55768  page reclaims
+                 476  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                 335  voluntary context switches
+               28172  involuntary context switches
+        423817187736  instructions retired
+        132994183427  cycles elapsed
+           684262456  peak memory footprint

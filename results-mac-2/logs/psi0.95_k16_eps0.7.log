@@ -1,0 +1,55 @@
+Priority 3
+Setup eps0.7
+Projection psi0.95_k16_eps0.7 — 22.3 min (5 × 267.86 s for the first-run default at this ψ and degree).
+[     0.2 s] Native bounded fitter; seed=5, n_w=3, MORSE=1, PDEC=8, WNEAR=0.3, A0=1, eps_factor=0.7, cap=600, window=20, relative tolerance=1e-4
+psi=0.95: eps_s=0.00283  core amplitude estimate a = 3.596 * k
+[     6.3 s] Training features: 22500 points, 1424 coefficients
+[    25.1 s] Training features ready; computing enrichment derivatives
+[    33.1 s] Computing weighted feature SVD
+[    37.5 s] SVD kept 587 of 1424 directions; starting optimizer
+[    40.7 s] Accepted iteration 1, training loss 1.538388080804e-03, last20rel=None
+[    52.3 s] Accepted iteration 10, training loss 9.492201862125e-07, last20rel=None
+[    66.1 s] Accepted iteration 20, training loss 7.879104752778e-07, last20rel=0.9999937437040333
+[    80.6 s] Accepted iteration 30, training loss 7.068113791097e-07, last20rel=0.2553767931022435
+[    95.0 s] Accepted iteration 40, training loss 6.251668709901e-07, last20rel=0.2065508828657055
+[   109.7 s] Accepted iteration 50, training loss 5.681870891006e-07, last20rel=0.19612628504039148
+[   123.4 s] Accepted iteration 60, training loss 5.263540158116e-07, last20rel=0.15805836771536294
+[   138.0 s] Accepted iteration 70, training loss 4.781666969426e-07, last20rel=0.15843442043091413
+[   152.4 s] Accepted iteration 80, training loss 4.543118592695e-07, last20rel=0.13687015654483511
+[   166.8 s] Accepted iteration 90, training loss 4.125598876651e-07, last20rel=0.13720489046404163
+[   181.4 s] Accepted iteration 100, training loss 3.884004559501e-07, last20rel=0.1450796451261932
+[   195.2 s] Accepted iteration 110, training loss 3.610839252196e-07, last20rel=0.12477209729904386
+[   209.6 s] Accepted iteration 120, training loss 3.325894588976e-07, last20rel=0.14369446842167205
+[   224.2 s] Accepted iteration 130, training loss 3.115802389524e-07, last20rel=0.13709745244722307
+[   238.8 s] Accepted iteration 140, training loss 2.841860576671e-07, last20rel=0.145534982951349
+[   252.7 s] Accepted iteration 150, training loss 2.695147217984e-07, last20rel=0.13500701230428147
+[   267.1 s] Accepted iteration 160, training loss 2.454016097995e-07, last20rel=0.13647554769580933
+[   282.1 s] Accepted iteration 170, training loss 2.315776105985e-07, last20rel=0.1407608124214153
+[   295.8 s] Accepted iteration 180, training loss 2.234172278413e-07, last20rel=0.08958532087922677
+[   310.6 s] Accepted iteration 190, training loss 2.168914613461e-07, last20rel=0.06341782875488956
+[   321.5 s] Accepted iteration 200, training loss 2.153337859102e-07, last20rel=0.036180924851990204
+[   334.2 s] Accepted iteration 210, training loss 2.153223808104e-07, last20rel=0.007234404369481065
+[   348.7 s] Accepted iteration 220, training loss 2.152934803252e-07, last20rel=0.00018717724561775147
+[   363.4 s] Accepted iteration 230, training loss 2.152657188829e-07, last20rel=0.00026314927074998006
+[   392.2 s] Fit complete after 239 accepted iterations; training loss 2.152629387615e-07; last20rel=0.00015627042078692258; stop reason: damping limit; validating and refining peak
+psi=0.95 k=16 n_w=3 eps_s=0.00283 a=[  37.4594 -836.8017 1745.2263]  sigma=2.3e-04  core |dlog eta| rms 7.4e-04 max 2.6e-03  S3 rho [235.925, 236.264]  peak 236.270  predicted 239.322  |Ric|/|Rm| on S3 1.7e-02  (439s)
+real 447.55
+user 820.18
+sys 11.84
+          7129579520  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1500041  page reclaims
+                 156  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1256  voluntary context switches
+              674590  involuntary context switches
+       6313887556269  instructions retired
+       2286218371641  cycles elapsed
+          7772592752  peak memory footprint

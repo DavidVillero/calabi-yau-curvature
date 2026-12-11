@@ -1,0 +1,45 @@
+Priority 1
+Setup default
+Projection psi0.95_k16_default — 22.3 min (5 × 267.86 s for the first-run default at this ψ and degree).
+[     0.2 s] Native bounded fitter; seed=5, n_w=3, MORSE=1, PDEC=8, WNEAR=0.3, A0=1, eps_factor=1.0, cap=600, window=20, relative tolerance=1e-4
+psi=0.95: eps_s=0.00404  core amplitude estimate a = 3.330 * k
+[     6.3 s] Training features: 22500 points, 1424 coefficients
+[    25.0 s] Training features ready; computing enrichment derivatives
+[    33.3 s] Computing weighted feature SVD
+[    38.6 s] SVD kept 587 of 1424 directions; starting optimizer
+[    42.2 s] Accepted iteration 1, training loss 1.723516076449e-03, last20rel=None
+[    52.9 s] Accepted iteration 10, training loss 3.990683176669e-07, last20rel=None
+[    67.3 s] Accepted iteration 20, training loss 3.930094906917e-07, last20rel=0.9999971830513165
+[    80.8 s] Accepted iteration 30, training loss 3.818312818608e-07, last20rel=0.04319319535790179
+[    95.6 s] Accepted iteration 40, training loss 3.746088272295e-07, last20rel=0.04681989595156699
+[   110.1 s] Accepted iteration 50, training loss 3.642173827608e-07, last20rel=0.046130057794349026
+[   124.6 s] Accepted iteration 60, training loss 3.575212425716e-07, last20rel=0.045614474128371114
+[   138.2 s] Accepted iteration 70, training loss 3.478721995833e-07, last20rel=0.04487754827527076
+[   152.7 s] Accepted iteration 80, training loss 3.420295599061e-07, last20rel=0.04333080337842809
+[   167.1 s] Accepted iteration 90, training loss 3.370403612008e-07, last20rel=0.031137407345249415
+[   180.7 s] Accepted iteration 100, training loss 3.339319161042e-07, last20rel=0.023675274745619656
+[   194.1 s] Accepted iteration 110, training loss 3.328948129978e-07, last20rel=0.012299856872218915
+[   206.9 s] Accepted iteration 120, training loss 3.327338032015e-07, last20rel=0.003587895750311117
+[   221.4 s] Accepted iteration 130, training loss 3.327337316459e-07, last20rel=0.000483880630457057
+[   223.4 s] Fit complete after 132 accepted iterations; training loss 3.327337083097e-07; last20rel=1.099701482870627e-05; stop reason: 20-accepted-step relative loss threshold; validating and refining peak
+psi=0.95 k=16 n_w=3 eps_s=0.00404 a=[  48.8026  201.37   -505.3476]  sigma=2.5e-04  core |dlog eta| rms 9.3e-04 max 2.9e-03  S3 rho [238.870, 239.900]  peak 239.912  predicted 239.322  |Ric|/|Rm| on S3 3.5e-03  (269s)
+real 277.80
+user 499.00
+sys 8.13
+          6490718208  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             1497338  page reclaims
+                 129  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1237  voluntary context switches
+              425244  involuntary context switches
+       4073413337675  instructions retired
+       1403057992878  cycles elapsed
+          7325997464  peak memory footprint

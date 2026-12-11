@@ -1,0 +1,53 @@
+Degree-12 reproduction recorded.
+Priority 1 in progress. Running quintic at ψ = 0.9, degree 16, setup eps0.7.
+Completed psi0.9_k16_eps0.7 after 379 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 1 in progress. Running quintic at ψ = 0.9, degree 16, setup default.
+Completed psi0.9_k16_default after 529 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 1 in progress. Running quintic at ψ = 0.9, degree 16, setup eps1.4.
+Completed psi0.9_k16_eps1.4 after 174 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 1 in progress. Running quintic at ψ = 0.8, degree 16, setup default.
+Completed psi0.8_k16_default after 600 accepted iterations. Stop reason: iteration cap.
+Priority 1 in progress. Running quintic at ψ = 0.95, degree 16, setup default.
+Completed psi0.95_k16_default after 132 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 2 in progress. Running quintic at ψ = 0.9, degree 14, setup eps0.5.
+Completed psi0.9_k14_eps0.5 after 102 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 2 in progress. Running quintic at ψ = 0.9, degree 14, setup eps0.7.
+Completed psi0.9_k14_eps0.7 after 140 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 2 in progress. Running quintic at ψ = 0.9, degree 14, setup eps0.85.
+Completed psi0.9_k14_eps0.85 after 241 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 2 in progress. Running quintic at ψ = 0.9, degree 14, setup default.
+Completed psi0.9_k14_default after 267 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 2 in progress. Running quintic at ψ = 0.9, degree 14, setup eps1.2.
+Completed psi0.9_k14_eps1.2 after 184 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 2 in progress. Running quintic at ψ = 0.9, degree 14, setup eps1.4.
+Completed psi0.9_k14_eps1.4 after 132 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 2 in progress. Running quintic at ψ = 0.9, degree 16, setup eps0.5.
+Completed psi0.9_k16_eps0.5 after 358 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 2 in progress. Running quintic at ψ = 0.9, degree 16, setup eps0.85.
+Completed psi0.9_k16_eps0.85 after 481 accepted iterations. Stop reason: damping limit.
+Priority 2 in progress. Running quintic at ψ = 0.9, degree 16, setup eps1.2.
+Completed psi0.9_k16_eps1.2 after 226 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 3 in progress. Running quintic at ψ = 0.8, degree 16, setup eps0.7.
+Completed psi0.8_k16_eps0.7 after 600 accepted iterations. Stop reason: iteration cap.
+Priority 3 in progress. Running quintic at ψ = 0.8, degree 16, setup eps1.4.
+Completed psi0.8_k16_eps1.4 after 600 accepted iterations. Stop reason: iteration cap.
+Priority 3 in progress. Running quintic at ψ = 0.95, degree 16, setup eps0.7.
+Completed psi0.95_k16_eps0.7 after 239 accepted iterations. Stop reason: damping limit.
+Priority 3 in progress. Running quintic at ψ = 0.95, degree 16, setup eps1.4.
+Completed psi0.95_k16_eps1.4 after 131 accepted iterations. Stop reason: damping limit.
+Degree-18 memory projection complete.
+Priority 4 in progress. Running quintic at ψ = 0.9, degree 18, setup default.
+Completed psi0.9_k18_default after 184 accepted iterations. Stop reason: 20-accepted-step relative loss threshold.
+Priority 5 in progress. Running K3 at ψ = 0.6, degree 10, setup k3.
+Completed psi0.6_k10_k3 after 7 accepted iterations. Stop reason: LM damping limit.
+Priority 5 in progress. Running K3 at ψ = 0.8, degree 10, setup k3.
+Completed psi0.8_k10_k3 after 7 accepted iterations. Stop reason: LM damping limit.
+Priority 5 in progress. Running K3 at ψ = 0.6, degree 12, setup k3.
+Completed psi0.6_k12_k3 after 8 accepted iterations. Stop reason: LM damping limit.
+Priority 5 in progress. Running K3 at ψ = 0.8, degree 12, setup k3.
+Completed psi0.8_k12_k3 after 11 accepted iterations. Stop reason: LM damping limit.
+Priority 5 in progress. Running K3 at ψ = 0.6, degree 14, setup k3.
+Completed psi0.6_k14_k3 after 10 accepted iterations. Stop reason: LM damping limit.
+Priority 5 in progress. Running K3 at ψ = 0.8, degree 14, setup k3.
+Completed psi0.8_k14_k3 after 10 accepted iterations. Stop reason: LM damping limit.
+Finished the requested priority sequence with 26 measured fits.

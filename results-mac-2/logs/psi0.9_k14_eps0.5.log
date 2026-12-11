@@ -1,0 +1,42 @@
+Priority 2
+Setup eps0.5
+Projection psi0.9_k14_eps0.5 — 12.1 min (5 × 145.06 s for the first-run default at this ψ and degree).
+[     0.2 s] Native bounded fitter; seed=5, n_w=3, MORSE=1, PDEC=8, WNEAR=0.3, A0=1, eps_factor=0.5, cap=600, window=20, relative tolerance=1e-4
+psi=0.9: eps_s=0.00407  core amplitude estimate a = 3.232 * k
+[     7.4 s] Training features: 22500 points, 660 coefficients
+[    16.9 s] Training features ready; computing enrichment derivatives
+[    25.0 s] Computing weighted feature SVD
+[    26.1 s] SVD kept 339 of 660 directions; starting optimizer
+[    26.9 s] Accepted iteration 1, training loss 1.739920234196e-03, last20rel=None
+[    31.6 s] Accepted iteration 10, training loss 8.055445130497e-07, last20rel=None
+[    37.1 s] Accepted iteration 20, training loss 6.989140127447e-07, last20rel=0.9999947959459066
+[    43.0 s] Accepted iteration 30, training loss 5.673280844212e-07, last20rel=0.2957209996089089
+[    48.9 s] Accepted iteration 40, training loss 5.052680516876e-07, last20rel=0.2770669317340182
+[    54.9 s] Accepted iteration 50, training loss 4.098878301319e-07, last20rel=0.2775118288916001
+[    60.5 s] Accepted iteration 60, training loss 3.508884026761e-07, last20rel=0.3055400959863799
+[    66.4 s] Accepted iteration 70, training loss 3.048926149235e-07, last20rel=0.25615597119475286
+[    71.6 s] Accepted iteration 80, training loss 2.837955418166e-07, last20rel=0.1912085447904054
+[    76.4 s] Accepted iteration 90, training loss 2.831782874065e-07, last20rel=0.07121959160110992
+[    80.4 s] Accepted iteration 100, training loss 2.831673291018e-07, last20rel=0.002213610230785121
+[    81.2 s] Fit complete after 102 accepted iterations; training loss 2.831669055640e-07; last20rel=4.154313608834677e-05; stop reason: 20-accepted-step relative loss threshold; validating and refining peak
+psi=0.9 k=14 n_w=3 eps_s=0.00407 a=[  21.4812 -315.287  1365.6033]  sigma=2.6e-04  core |dlog eta| rms 8.0e-04 max 2.8e-03  S3 rho [91.213, 91.444]  peak 91.447  predicted 92.810  |Ric|/|Rm| on S3 2.1e-02  (118s)
+real 127.53
+user 213.52
+sys 2.85
+          4140695552  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+              604184  page reclaims
+                 130  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                1224  voluntary context switches
+              208083  involuntary context switches
+       2015669430901  instructions retired
+        617405105950  cycles elapsed
+          3954020312  peak memory footprint

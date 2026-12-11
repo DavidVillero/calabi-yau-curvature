@@ -44,6 +44,31 @@ to 93.09. All degree-16 fits stopped at the optimizer's 120-iteration cap, so th
 
 ![Quintic gap by degree](assets/quintic-gap-by-degree.png)
 
+**Converged fits and width sweep** (`results-mac-2/`, same Mac). Fits were rerun until the training loss changed by
+less than 10⁻⁴ (relative) over 20 accepted steps, with a 600-step cap:
+
+- At ψ = 0.9 the default gap keeps shrinking with degree among converged fits: +0.67% (k = 14), +0.42% (k = 16),
+  **+0.18% (k = 18)**. Converging the earlier capped degree-16 fits moved their peaks by at most 0.36 (0.39 points).
+- At ψ = 0.9 the spread across enrichment widths 0.5–1.4 fell from 3.7% of the prediction at degree 14 to 2.0% at
+  degree 16. Both ranges contain the prediction, and the two degree curves cross near it (between widths 0.85 and 1,
+  at a gap of roughly +0.1% to +0.2%; the degree-16 fit at width 0.85 narrowly missed the loss criterion).
+- ψ = 0.8 is unresolved: all three degree-16 fits hit the 600-step cap and sit +0.53% to +0.95% above the prediction.
+  At ψ = 0.95 only the default fit converged (+0.42%); the two width variants stalled.
+
+![Quintic width sweep](assets/quintic-width-sweep.png)
+
+**K3 degree check.** Plain fits at degrees 10, 12 and 14 (each stops at the Levenberg–Marquardt damping limit
+after 7–11 steps, with validation residuals 10⁻⁵ to 2×10⁻⁷):
+
+| ψ   | predicted | k = 10   | k = 12   | k = 14   |
+|-----|-----------|----------|----------|----------|
+| 0.6 | 7.9150    | +0.56%   | +0.49%   | +0.48%   |
+| 0.8 | 18.0692   | +1.53%   | +0.46%   | +0.17%   |
+
+At ψ = 0.8, nearer the pinch, the gap keeps falling with degree; at ψ = 0.6 it levels off near +0.5%. That pattern
+is what a finite-distance correction that vanishes at the pinch would look like, but two ψ values cannot establish it.
+
+
 Predictions use exact periods: the vanishing-sphere period from the ₄F₃ fundamental period and
 m_Ω from the analytic Hodge pairing (`src/verify_periods.py`). "Measured" is the largest curvature found
 on one particular fitted metric (K3: degree 10, degree 12 at ψ = 0.8; quintic: conifold-enriched, degree 16).
@@ -117,13 +142,14 @@ ratio ρ_max/ρ_pred → 1 a candidate corollary. What appears to be new here is
 benchmark along these two families, not the underlying idea.
 
 Open question: after the period dependence is removed, does a finite-distance correction survive a change of
-numerical method (radial profile, width, search start)? So far it does not: at degree 16 the quintic gap is
-smaller than the spread between fitting setups. Corrections and pointers are welcome via issues.
+numerical method (radial profile, width, search start)? On the quintic at ψ = 0.9, not so far: the converged gap
+falls to +0.18% at degree 18, and the setup spread shrinks with degree around the prediction. On K3 a gap of about
++0.5% persists at ψ = 0.6, away from the pinch; mapping it across ψ is the next step. Corrections and pointers are welcome via issues.
 
 The code, derivations and literature search were done with Claude (Anthropic). An independent AI-assisted
 review (Dec 2026) checked the constants, periods and curvature code, and found the errors listed in
 `NOTES.md` under Errata. The same reviewer ran the higher-degree quintic fits in `results-mac/`
-(its report is `results-mac/REPORT.md`).
+(reports in `results-mac/REPORT.md` and `results-mac-2/REPORT.md`).
 
 ## License
 

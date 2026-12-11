@@ -1,0 +1,48 @@
+Priority 5
+Setup k3
+Projection psi0.8_k10_k3 — 0.7 min (41.5 s measured at ψ = 0.6, degree 10 × 1.00).
+[     0.0 s] Continuation starts from psi0.6_k10_k3.pkl (psi=0.6)
+[     0.0 s] K3 psi=0.8 k=10, seed=5, 3000 training and 3000 validation lines, 240 random plus 30 high/30 low starts and 9 previous orbits
+[     0.5 s] Starting training with 172 coefficients and rank 80
+[     0.6 s] Accepted 1, loss 2.0419994178e-02, relative 20-step change None
+[     1.5 s] Fit ended after 7 accepted iterations: LM damping limit, training loss 7.7811313615e-08
+
+psi=0.800 k=10 M=172  sigma=2.0e-04  euler=24.16  sampled rho range [0.0176, 18.2391]  (42s)
+   rho=  18.34506  index=4  size= 192  hits= 15  |Z| sorted=[0.967 0.967 1.000 1.000]  node-dist=0.161
+   rho=  18.32961  index=3  size= 384  hits= 10  |Z| sorted=[0.958 0.970 0.970 1.000]  node-dist=0.161
+   rho=  18.32378  index=2  size= 128  hits=  1  |Z| sorted=[0.954 0.954 0.954 1.000]  node-dist=0.161
+   rho=  18.32169  index=2  size=  96  hits=  7  |Z| sorted=[1.000 1.000 1.000 1.000]  node-dist=0.161
+   rho=   0.31373  index=3  size=  96  hits= 21  |Z| sorted=[0.693 0.693 1.000 1.000]  node-dist=0.524
+   rho=   0.04562  index=2  size= 128  hits= 23  |Z| sorted=[0.605 0.605 0.605 1.000]  node-dist=0.628
+   rho=   0.03378  index=2  size= 128  hits= 64  |Z| sorted=[1.781e-07 1.000e+00 1.000e+00 1.000e+00]  node-dist=0.662
+   rho=   0.02654  index=2  size= 384  hits= 15  |Z| sorted=[0.176 0.696 0.817 1.000]  node-dist=0.703
+   rho=   0.02650  index=1  size= 192  hits=  2  |Z| sorted=[0.181 0.760 0.760 1.000]  node-dist=0.702
+   rho=   0.02610  index=1  size= 384  hits= 34  |Z| sorted=[0.216 0.754 0.754 1.000]  node-dist=0.646
+   rho=   0.02016  index=4  size=  24  hits=  1  |Z| sorted=[1.171e-11 1.522e-11 1.000e+00 1.000e+00]  node-dist=0.859
+   rho=   0.01927  index=3  size= 192  hits=  3  |Z| sorted=[0.110 0.110 1.000 1.000]  node-dist=0.755
+   rho=   0.01895  index=2  size= 384  hits=  8  |Z| sorted=[0.022 0.184 0.997 1.000]  node-dist=0.780
+   rho=   0.01862  index=1  size= 192  hits= 25  |Z| sorted=[0.151 0.151 1.000 1.000]  node-dist=0.763
+   rho=   0.01752  index=1  size= 384  hits= 13  |Z| sorted=[0.171 0.171 0.976 1.000]  node-dist=0.754
+   rho=   0.01751  index=0  size= 384  hits= 31  |Z| sorted=[0.152 0.187 0.977 1.000]  node-dist=0.762
+   Morse sum = 24   (critical orbits: 16, converged 273/309)
+[    42.0 s] K3 peak 18.345064924, prediction 18.069236097, global validation sigma 2.003368e-04, peak source critical orbit
+real 42.30
+user 43.18
+sys 0.36
+           700825600  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               47190  page reclaims
+                  41  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+               24926  involuntary context switches
+        434663982360  instructions retired
+        136180783921  cycles elapsed
+           683476024  peak memory footprint

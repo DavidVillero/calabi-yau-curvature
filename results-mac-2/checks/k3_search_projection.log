@@ -1,0 +1,4 @@
+Small fixed-point geometry timing, psi=.6, FS coefficients, 192 points, single BLAS thread, before the K3 stage.
+k10: 0.029s for 192 points. Extrapolation for 269400 curvature samples: 40s. Excludes training, fit/runtime-size effects, and continuation starts.
+k12: 0.060s for 192 points. Extrapolation for 269400 curvature samples: 85s. Excludes training, fit/runtime-size effects, and continuation starts.
+k14: 0.079s for 192 points. Extrapolation for 269400 curvature samples: 110s. Excludes training, fit/runtime-size effects, and continuation starts.

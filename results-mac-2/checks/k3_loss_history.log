@@ -1,0 +1,4 @@
+[     0.0 s] Starting training with 9 coefficients and rank 7
+[     0.0 s] Accepted 1, loss 6.6195535423e-03, relative 20-step change None
+[     0.0 s] Fit ended after 4 accepted iterations: iteration cap, training loss 2.2323937758e-04
+K3 loss history exactly matches initial objective and all four accepted reference updates.

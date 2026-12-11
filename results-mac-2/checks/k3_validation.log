@@ -1,0 +1,10 @@
+[     0.0 s] Starting training with 9 coefficients and rank 7
+[     0.0 s] Accepted 1, loss 6.6195535423e-03, relative 20-step change None
+[     0.0 s] Fit ended after 4 accepted iterations: iteration cap, training loss 2.2323937758e-04
+four-update trial: max abs coefficient deviation 0.0 relative loss error 0.0
+sigma max absolute difference 6.938893903907228e-18
+euler max absolute difference 2.1316282072803006e-14
+R2 max absolute difference 5.5067062021407764e-14
+K3 prediction 0.6 7.914980600549702
+K3 prediction 0.8 18.069236096946202
+All K3 fixture checks passed
